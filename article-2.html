@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Change the Recipe, Keep the Taste: What Heineken's Brewers Can Teach Its Transition Managers</title>
+<meta name="description" content="Heineken is moving thousands of roles into its business services hubs, including a new one in Hyderabad. It solved a version of this problem 140 years ago, with yeast.">
+<style>
+  :root {
+    --paper: #F3F5F1;
+    --paper-deep: #E8EEEA;
+    --ink: #1f1d1a;
+    --ink-soft: #5a554c;
+    --rule: #D6DED9;
+    --navy: #0D5C57;
+    --navy-tint: #DDEEEA;
+    --muted-bar: #bdb6a6;
+  }
+  * { box-sizing: border-box; }
+  html { background: var(--paper); }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Times New Roman", Times, serif;
+    font-size: 20px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .masthead { border-bottom: 3px double var(--ink); text-align: center; padding: 18px 20px 12px; }
+  .masthead .name { font-size: 15px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--ink-soft); }
+  article { max-width: 700px; margin: 0 auto; padding: 40px 22px 72px; }
+  .kicker { font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--navy); font-weight: bold; margin: 0 0 14px; }
+  h1 { font-size: clamp(32px, 5.6vw, 46px); line-height: 1.1; font-weight: bold; margin: 0 0 18px; letter-spacing: -0.01em; }
+  .standfirst { font-size: 23px; line-height: 1.45; font-style: italic; color: var(--ink-soft); margin: 0 0 22px; }
+  .byline { font-size: 15px; color: var(--ink-soft); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); padding: 10px 0; margin-bottom: 34px; letter-spacing: 0.04em; }
+  .byline strong { color: var(--ink); letter-spacing: 0.08em; text-transform: uppercase; }
+  h2 { font-size: 27px; line-height: 1.2; margin: 48px 0 14px; padding-top: 14px; border-top: 1px solid var(--rule); }
+  h3.lesson { font-size: 21px; margin: 30px 0 8px; color: var(--navy); }
+  p { margin: 0 0 20px; }
+  a { color: var(--navy); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+  blockquote { margin: 40px 0; padding: 22px 0; border-top: 2px solid var(--navy); border-bottom: 2px solid var(--navy); font-size: 29px; line-height: 1.3; font-style: italic; color: var(--navy); text-align: center; }
+  blockquote cite { display: block; font-size: 15px; font-style: normal; color: var(--ink-soft); margin-top: 10px; letter-spacing: 0.04em; }
+  figure { margin: 36px 0; padding: 22px 22px 16px; background: var(--paper-deep); border: 1px solid var(--rule); }
+  figure h3 { font-size: 20px; margin: 0 0 4px; line-height: 1.3; }
+  figure .sub { font-size: 15px; color: var(--ink-soft); margin: 0 0 14px; }
+  figure svg { width: 100%; height: auto; display: block; }
+  figcaption { font-size: 13px; color: var(--ink-soft); margin-top: 12px; letter-spacing: 0.02em; }
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .stat { background: #FAFBF9; border: 1px solid var(--rule); border-top: 4px solid var(--navy); padding: 14px 16px 12px; }
+  .stat .num { font-size: 34px; font-weight: bold; color: var(--navy); line-height: 1.1; }
+  .stat .lbl { font-size: 16px; line-height: 1.35; color: var(--ink); margin-top: 6px; }
+  .timeline { list-style: none; margin: 0; padding: 0 0 0 4px; position: relative; }
+  .timeline::before { content: ""; position: absolute; left: 94px; top: 8px; bottom: 8px; width: 2px; background: var(--rule); }
+  .timeline li { display: grid; grid-template-columns: 78px 1fr; gap: 26px; padding: 8px 0; position: relative; font-size: 17px; line-height: 1.4; }
+  .timeline li::before { content: ""; position: absolute; left: 83px; top: 15px; width: 12px; height: 12px; border-radius: 50%; background: var(--paper-deep); border: 2px solid var(--navy); }
+  .timeline li.now::before { background: var(--navy); }
+  .timeline .yr { font-weight: bold; color: var(--navy); text-align: right; }
+  .author { margin-top: 48px; padding: 18px 20px; border-left: 4px solid var(--navy); background: var(--paper-deep); font-size: 17px; font-style: italic; }
+  .kicker-line { font-size: 23px; font-style: italic; margin-top: 28px; }
+  .refs { font-size: 15px; line-height: 1.5; color: var(--ink-soft); }
+  .refs h2 { font-size: 20px; }
+  .refs ol { padding-left: 22px; }
+  .refs li { margin-bottom: 8px; }
+  .next { margin-top: 40px; padding: 16px 20px; border: 1px solid var(--rule); background: #FAFBF9; font-size: 17px; }
+  @media (max-width: 560px) {
+    body { font-size: 18px; }
+    blockquote { font-size: 23px; }
+    figure { padding: 16px 12px 12px; }
+    .stats { grid-template-columns: 1fr; }
+    .stat .num { font-size: 30px; }
+    .timeline::before { left: 73px; }
+    .timeline li { grid-template-columns: 58px 1fr; gap: 24px; }
+    .timeline li::before { left: 62px; }
+  }
+</style>
+</head>
+<body>
+<nav style="position:sticky;top:0;z-index:10;background:#F3F5F1;border-bottom:1px solid #D6DED9;padding:12px 20px;font:500 14px Inter,system-ui,sans-serif;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap"><a href="index.html#reading" style="color:#0D5C57;text-decoration:none">&larr; Back to Prachi's portfolio</a><a href="article.html" style="color:#0D5C57;text-decoration:none">Read Part 1 &rarr;</a></nav>
+<header class="masthead"><div class="name">Notes on People &amp; Work</div></header>
+
+<article>
+  <p class="kicker">Opinion &middot; Same Team, Three Cities &middot; Part 2</p>
+  <h1>Change the Recipe, Keep the Taste: What Heineken's Brewers Can Teach Its Transition Managers</h1>
+  <p class="standfirst">Heineken is moving thousands of roles into its business services hubs, including a new one in Hyderabad. It solved a version of this problem 140 years ago, with yeast.</p>
+  <div class="byline"><strong>By Prachi Purohit</strong> &nbsp;&middot;&nbsp; November 2026 &nbsp;&middot;&nbsp; 7 min read</div>
+
+  <h2>A yeast that never moves</h2>
+  <p>Order a Heineken in Hyderabad, Lagos or Lisbon and it should taste like one poured in Amsterdam. That consistency is not luck. It is a 140-year-old answer to one of the hardest problems in global business: how do you move work to a new place without losing what made it work?</p>
+  <p>In 1864, a 22-year-old Gerard Adriaan Heineken bought De Hooiberg, an old Amsterdam brewery. In 1879 the company hired Dr Hartog Elion, a former student of Louis Pasteur, to study yeast. Over the next years he bred a single strain, the Heineken A-yeast, which the company would eventually ship from Holland to every brewery it owned or ran, so that the beer tasted the same wherever it was made (<a href="https://company-histories.com/Heineken-NV-Company-History.html">Company Histories</a>). Today it is still grown at the Zoeterwoude brewery near Leiden and supplied from there to Heineken's other breweries (<a href="https://www.diffordsguide.com/producers/621/heineken-brouwerijen-bv-heineken-brewery/history">Difford's Guide</a>).</p>
+  <p>Heineken is now attempting the same trick with something far harder to bottle: the way its office work gets done.</p>
+
+  <h2>The great move</h2>
+  <p>In October 2025, Heineken unveiled EverGreen 2030, its five-year strategy. Among its promises: to double the size of HEINEKEN Business Services (HBS), its network of in-house capability centres, and to turn the Amsterdam head office into a "more focused strategic centre", with some roles relocated to HBS and others made redundant (<a href="https://www.globenewswire.com/news-release/2025/10/23/3171653/0/en/The-Future-of-Beer-is-Ever-Green.html">Heineken</a>; <a href="https://finance.yahoo.com/news/heineken-global-hq-restructure-affect-175736758.html">Just Drinks</a>).</p>
+  <p>In February 2026, the company said it would cut 5,000 to 6,000 roles over two years, close to 7% of its 87,000 people, and switch around 3,000 roles into HBS (<a href="https://www.bloomberg.com/news/articles/2026-02-11/heineken-s-sales-give-early-sign-beer-slump-may-be-easing">Bloomberg</a>; <a href="https://www.just-drinks.com/?p=231748">Just Drinks</a>).</p>
+
+  <figure>
+    <h3>EverGreen 2030 in four numbers</h3>
+    <p class="sub">What Heineken has announced since October 2025</p>
+    <div class="stats">
+      <div class="stat"><div class="num">3,000</div><div class="lbl">roles to switch into HEINEKEN Business Services</div></div>
+      <div class="stat"><div class="num">5,000&ndash;6,000</div><div class="lbl">roles to be cut over two years, about 7% of the workforce</div></div>
+      <div class="stat"><div class="num">~1,600</div><div class="lbl">jobs planned at HBS India in Hyderabad in the coming years</div></div>
+      <div class="stat"><div class="num">&euro;400&ndash;500m</div><div class="lbl">in additional annual gross savings targeted</div></div>
+    </div>
+    <figcaption>Sources: Heineken EverGreen 2030 release (Oct 2025); Bloomberg and Just Drinks (Feb 2026); Telangana Today (Apr 2026)</figcaption>
+  </figure>
+
+  <p>India is part of that story. On 29 April 2026, HBS India opened in Hyderabad's Financial District, Heineken's fourth hub after Poland, Mexico and Brazil and its first in Asia-Pacific. It will handle finance operations, digital and technology, data and analytics, and process transformation. Officials expect over 300 jobs in the first phase, rising to around 1,600 (<a href="https://live.euronext.com/en/products/equities/company-news/2026-04-29-heineken-strengthens-global-capability-footprint-official">Heineken</a>; <a href="https://telanganatoday.com/heineken-opens-global-capability-centre-in-hyderabad">Telangana Today</a>).</p>
+
+  <figure>
+    <h3>From one brewery to a global network of hubs</h3>
+    <p class="sub">Milestones in how Heineken moves its know-how</p>
+    <ol class="timeline">
+      <li><span class="yr">1864</span><span>Gerard Adriaan Heineken, 22, buys the De Hooiberg brewery in Amsterdam</span></li>
+      <li><span class="yr">1886</span><span>Dr Hartog Elion perfects the Heineken A-yeast, later shipped to every Heineken brewery</span></li>
+      <li><span class="yr">2011</span><span>Heineken picks Krak&oacute;w for its in-house finance shared services centre</span></li>
+      <li><span class="yr">Oct 2025</span><span>EverGreen 2030: double HBS, reshape the Amsterdam head office</span></li>
+      <li><span class="yr">Feb 2026</span><span>5,000&ndash;6,000 roles to go over two years; around 3,000 to switch into HBS</span></li>
+      <li class="now"><span class="yr">Apr 2026</span><span><strong>HBS India opens in Hyderabad</strong>, the fourth hub after Poland, Mexico and Brazil</span></li>
+    </ol>
+    <figcaption>Sources: Company Histories; Euronews; ASPIRE; Heineken releases; Bloomberg; Just Drinks</figcaption>
+  </figure>
+
+  <p>Every one of those roles is a handover. Somewhere, a person who knows how a process really works, with its exceptions and unwritten rules, has to teach it to someone new, often in another time zone. The job of making that happen has a title: Transition Manager. Heineken's advert for the role at its Krak&oacute;w hub describes project-managing the transition of processes from its operating companies, often remotely, and acting as the link between knowledge-capture teams, senior leaders and the business (<a href="https://www.careersinpoland.com/job/512380,transition-manager-krakow">Heineken via Careers in Poland</a>).</p>
+
+  <h2>Why handovers go wrong</h2>
+  <p>Across the industry, transitions disappoint more often than they succeed. In a study by HFS Research, only 41% of enterprises said their transitions met value expectations. The reasons were rarely technical.</p>
+
+  <figure>
+    <h3>Handovers stumble on clarity and people, not technology</h3>
+    <p class="sub">Share of respondents citing each problem in GCC and outsourcing transitions</p>
+    <svg viewBox="0 0 680 250" role="img" aria-label="Poor documentation 58%, unclear ownership 58%, change management started only after execution 52%, unclear scope 46%, limited access to experts 40%" font-family="Times New Roman, Times, serif">
+      <g font-size="15" text-anchor="end" fill="#1f1d1a">
+        <text x="300" y="32">Poor documentation (transition teams)</text>
+        <text x="300" y="78">Unclear ownership (enterprises)</text>
+        <text x="300" y="124">Change management starts late (enterprises)</text>
+        <text x="300" y="170">Unclear scope (transition teams)</text>
+        <text x="300" y="216">Limited access to experts (transition teams)</text>
+      </g>
+      <rect x="312" y="12" width="197" height="30" fill="var(--muted-bar)"/>
+      <rect x="312" y="58" width="197" height="30" fill="var(--muted-bar)"/>
+      <rect x="312" y="104" width="177" height="30" fill="var(--navy)"/>
+      <rect x="312" y="150" width="156" height="30" fill="var(--muted-bar)"/>
+      <rect x="312" y="196" width="136" height="30" fill="var(--muted-bar)"/>
+      <g font-size="18" font-weight="bold">
+        <text x="517" y="33" fill="#1f1d1a">58%</text>
+        <text x="517" y="79" fill="#1f1d1a">58%</text>
+        <text x="497" y="125" fill="#0D5C57">52%</text>
+        <text x="476" y="171" fill="#1f1d1a">46%</text>
+        <text x="456" y="217" fill="#1f1d1a">40%</text>
+      </g>
+    </svg>
+    <figcaption>Source: HFS Research, "Fix the baton pass: why transitions break"</figcaption>
+  </figure>
+
+  <p>More than half of enterprises begin managing the human side of change only after the move is already under way. The knowledge that matters most, which client prefers what and which approval really counts, is the knowledge least likely to be written down. As one GCC head told HFS, "Trust deficits are the real killer" (<a href="https://www.hfsresearch.com/research/fix-baton-pass-transitions-break/">HFS Research</a>).</p>
+
+  <blockquote>"If you want to get the same taste, you need to change the recipe."<cite>Willem van Waesberghe, Heineken master brewer</cite></blockquote>
+
+  <h2>What the brewers already know</h2>
+  <p>Heineken's brewers solved the consistency problem long before anyone used the phrase "global capability centre". Their method reads like a transition playbook.</p>
+
+  <figure>
+    <h3>The brewing method is a transition playbook</h3>
+    <p class="sub">Four brewing practices and their office equivalents</p>
+    <svg viewBox="0 0 680 380" role="img" aria-label="Four lessons: one A-yeast shipped worldwide maps to naming the critical knowledge and moving it first; recipe tweaked for local water maps to redesigning the process for the receiving team; technicians travel and new brewers train in the Netherlands maps to shadowing in person both ways; trained tasters check batches maps to measuring what people experience." font-family="Times New Roman, Times, serif">
+      <defs><marker id="b1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8f887a"/></marker></defs>
+      <text x="160" y="32" text-anchor="middle" font-size="15" font-weight="bold" letter-spacing="2" fill="#5a554c">IN THE BREWERY</text>
+      <text x="520" y="32" text-anchor="middle" font-size="15" font-weight="bold" letter-spacing="2" fill="#0D5C57">IN A TRANSITION</text>
+      <g stroke="#8f887a" stroke-width="1.25" fill="#FAFBF9">
+        <rect x="20" y="50" width="280" height="64" rx="6"/><rect x="20" y="130" width="280" height="64" rx="6"/>
+        <rect x="20" y="210" width="280" height="64" rx="6"/><rect x="20" y="290" width="280" height="64" rx="6"/>
+      </g>
+      <g stroke="#0D5C57" stroke-width="1.5" fill="var(--navy-tint)">
+        <rect x="380" y="50" width="280" height="64" rx="6"/><rect x="380" y="130" width="280" height="64" rx="6"/>
+        <rect x="380" y="210" width="280" height="64" rx="6"/><rect x="380" y="290" width="280" height="64" rx="6"/>
+      </g>
+      <g fill="none" stroke="#8f887a" stroke-width="1.25">
+        <path d="M300 82H377" marker-end="url(#b1)"/><path d="M300 162H377" marker-end="url(#b1)"/>
+        <path d="M300 242H377" marker-end="url(#b1)"/><path d="M300 322H377" marker-end="url(#b1)"/>
+      </g>
+      <g font-size="16" text-anchor="middle" fill="#1f1d1a">
+        <text x="160" y="77">One A-yeast, grown in one place</text><text x="160" y="98">and shipped worldwide</text>
+        <text x="160" y="157">Recipe adjusted for local water,</text><text x="160" y="178">taste kept the same</text>
+        <text x="160" y="237">Technicians travel; new brewers</text><text x="160" y="258">train in the Netherlands</text>
+        <text x="160" y="317">Trained tasters check</text><text x="160" y="338">batches for consistency</text>
+      </g>
+      <g font-size="16" text-anchor="middle" fill="#0D5C57" font-weight="bold">
+        <text x="520" y="77">Name the critical knowledge</text><text x="520" y="98">and move it first</text>
+        <text x="520" y="157">Redesign the process for the</text><text x="520" y="178">receiving team; don't copy it</text>
+        <text x="520" y="237">Shadow and reverse-shadow</text><text x="520" y="258">in person, both ways</text>
+        <text x="520" y="317">Measure what people experience,</text><text x="520" y="338">not just the go-live date</text>
+      </g>
+    </svg>
+  </figure>
+
+  <h3 class="lesson">1. Protect the one thing that must not change</h3>
+  <p>Heineken does not ship its beer from Amsterdam to every market. It ships the yeast. Everything else is local. A transition should start the same way: decide which knowledge is the "yeast", the judgement calls, exceptions and controls that make the process work, and move that first, through people rather than documents.</p>
+
+  <h3 class="lesson">2. Change the recipe to keep the taste</h3>
+  <p>Heineken's master brewer Willem van Waesberghe has explained that brewers alter the recipe every year to hold the taste steady (<a href="https://digital.copcomm.com/i/661678/103">The Tasting Panel</a>), and other breweries match the Zoeterwoude beer by tweaking the recipe for the minerals in local water (<a href="https://www.diffordsguide.com/producers/621/heineken-brouwerijen-bv-heineken-brewery/history">Difford's Guide</a>). A process copied unchanged from Amsterdam into Hyderabad will not behave the same way. Role design, working hours and decision rights have to be adjusted for the receiving team if the outcome is to stay the same.</p>
+
+  <h3 class="lesson">3. Move people, not just paper</h3>
+  <p>When Heineken opens a new brewery, technicians travel from the Netherlands to install the equipment, and the new brewery's staff go to a Dutch training centre (<a href="https://www.yahoo.com/lifestyle/articles/heineken-reveals-secret-success-beer-222936719.html">Food &amp; Wine via Yahoo</a>). The office equivalent is shadowing and reverse-shadowing: the new team watches, then leads while the old team checks. Both need people in the same room at least once, which means budgeting for travel in both directions.</p>
+
+  <h3 class="lesson">4. Taste every batch</h3>
+  <p>At Zoeterwoude, panels of trained tasters sample the beer to make sure it matches the standard (<a href="https://www.diffordsguide.com/producer/1288/heineken/brewing">Difford's Guide</a>). Transitions are usually judged by whether they went live on time. HFS found that 86% of enterprises support measuring the experience of the people affected, but only 28% actually track it. The batch that matters is the one the business and the new team feel, months after go-live.</p>
+
+  <h2>The part no recipe covers</h2>
+  <p>Yeast does not worry about its job. People do. In this transition, the people with the deepest knowledge are often the ones whose roles are moving or going. The people receiving the work are often new hires, expected to deliver within months.</p>
+  <p>Heineken's stated purpose is to "brew the joy of true togetherness to inspire a better world." A transition is where that purpose is tested inside the company: in how it treats those who are leaving, and how quickly those who are joining feel they belong.</p>
+  <p>That makes transitions HR's work as much as operations'. It means telling people honestly why the work is moving before knowledge transfer begins, recognising and fairly treating the people who teach their successors, onboarding the receiving team as a team rather than as headcount, and watching retention closely in the first year, when the knowledge is most fragile. HFS's advice to name a transition lead early and involve HR from day one is not a nicety. It is the difference between moving a process and moving the know-how inside it.</p>
+
+  <h2>The taste test ahead</h2>
+  <p>Heineken learned in 1886 that it could brew the same beer anywhere by protecting what mattered and adapting the rest. EverGreen 2030 will test whether it can do the same with work. The answer will be decided less in process maps than in thousands of handovers between people who have never met.</p>
+  <p class="kicker-line">Get those right, and the work will taste the same in Hyderabad as it did in Amsterdam.</p>
+
+  <div class="author">Prachi Purohit is a PGP student in Human Resource and Organisation Strategy at Masters' Union, Gurugram. She previously worked in operations at Bank of New York Pershing, Pune. This is the second piece in her series on HR and global work.</div>
+
+  <p class="next">Read Part 1 of the series: <a href="article.html">Same Team, Three Cities</a></p>
+
+  <section class="refs">
+    <h2>References</h2>
+    <ol>
+      <li><a href="https://company-histories.com/Heineken-NV-Company-History.html">Heineken N.V. company history</a>, Company Histories</li>
+      <li><a href="https://www.euronews.com/culture/2023/06/12/how-the-dutch-concept-of-gezellig-is-at-the-heart-of-150-years-of-heineken-history">How the Dutch concept of 'gezellig' is at the heart of 150 years of Heineken history</a>, Euronews, 2023</li>
+      <li><a href="https://www.globenewswire.com/news-release/2025/10/23/3171653/0/en/The-Future-of-Beer-is-Ever-Green.html">The Future of Beer is (Ever)Green</a>, Heineken N.V., 23 October 2025</li>
+      <li><a href="https://finance.yahoo.com/news/heineken-global-hq-restructure-affect-175736758.html">Heineken HQ restructure to affect 400 jobs</a>, Just Drinks, October 2025</li>
+      <li><a href="https://www.bloomberg.com/news/articles/2026-02-11/heineken-s-sales-give-early-sign-beer-slump-may-be-easing">Heineken cuts 7% of staff as beer slump weighs on brewer</a>, Bloomberg, 11 February 2026</li>
+      <li><a href="https://www.just-drinks.com/?p=231748">Heineken job cuts and HBS expansion</a>, Just Drinks, February 2026</li>
+      <li><a href="https://live.euronext.com/en/products/equities/company-news/2026-04-29-heineken-strengthens-global-capability-footprint-official">HEINEKEN strengthens global capability footprint with official opening of Business Services Centre in India</a>, Heineken N.V., 29 April 2026</li>
+      <li><a href="https://telanganatoday.com/heineken-opens-global-capability-centre-in-hyderabad">Heineken opens Global Capability Centre in Hyderabad</a>, Telangana Today, April 2026</li>
+      <li><a href="https://thedragonwakes.aspire.org.pl/?p=1098">HEINEKEN Global Shared Services profile</a>, ASPIRE</li>
+      <li><a href="https://www.careersinpoland.com/job/512380,transition-manager-krakow">Transition Manager, HEINEKEN Global Shared Services, Krak&oacute;w</a>, Careers in Poland</li>
+      <li><a href="https://www.hfsresearch.com/research/fix-baton-pass-transitions-break/">Fix the baton pass: why transitions break</a>, HFS Research</li>
+      <li><a href="https://digital.copcomm.com/i/661678/103">Heineken feature</a>, The Tasting Panel magazine</li>
+      <li><a href="https://www.yahoo.com/lifestyle/articles/heineken-reveals-secret-success-beer-222936719.html">Heineken reveals the secret to the success of its beer</a>, via Yahoo</li>
+      <li><a href="https://www.diffordsguide.com/producer/1288/heineken/brewing">Heineken brewing</a>, Difford's Guide</li>
+    </ol>
+  </section>
+</article>
+</body>
+</html>
