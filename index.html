@@ -74,7 +74,7 @@ h2.sec{font-size:clamp(34px,4.6vw,54px);line-height:1.05}
 .tourbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;flex-wrap:wrap}
 .tourbar button{background:none;border:1px solid rgba(255,255,255,.6);color:#fff;border-radius:999px;padding:6px 14px;font:500 13px var(--sans);cursor:pointer}
 body.quick .tourbar{display:block}
-body.quick [data-quick="hide"]{display:none}
+
 
 /* HERO */
 .hero{padding:44px 0 70px;position:relative;overflow:hidden}
@@ -776,6 +776,30 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
 .hf-pic{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);background:#eee}
 .hf-pic img{width:100%;height:auto;display:block;transition:transform .5s}
 .hf-pic:hover img{transform:scale(1.03)}
+.cf summary.has-pic{padding-right:150px;position:relative}
+.cf-thumb{position:absolute;right:16px;top:50%;transform:translateY(-50%) rotate(2deg);width:118px;height:150px;object-fit:cover;object-position:50% 30%;border-radius:8px;border:4px solid #fff;box-shadow:0 10px 22px -12px rgba(0,0,0,.55)}
+.cf summary.has-pic .cf-round{right:150px}
+@media (max-width:520px){.cf summary.has-pic{padding-right:110px}.cf-thumb{width:84px;height:110px;right:12px}}
+.ac-note{font:500 12.5px/1.35 var(--sans);color:var(--coralText);background:var(--coralSoft);padding:5px 8px;border-radius:6px;align-self:flex-start}
+.ir{margin-top:28px}
+.ir-head h3{font-size:clamp(24px,2.6vw,32px);margin:6px 0 6px}
+.ir-head p{margin:0 0 16px;color:var(--ink2)}
+.ir-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+@media (max-width:860px){.ir-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ir-tile{position:relative;padding:0;border:0;border-radius:12px;overflow:hidden;background:#202124;cursor:zoom-in;aspect-ratio:4/3;box-shadow:0 12px 24px -16px rgba(0,0,0,.6);transition:transform .25s}
+.ir-tile:hover{transform:translateY(-3px)}
+.ir-tile img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block}
+.ir-tile span{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;background:linear-gradient(transparent,rgba(20,24,26,.88));color:#fff;font:500 11px var(--mono);display:flex;flex-direction:column;gap:2px;text-align:left}
+.ir-tile span b{font:600 13px var(--sans)}
+.cf.win{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px;align-items:center;padding:22px;margin:0 0 18px}
+@media (max-width:760px){.cf.win{grid-template-columns:1fr}}
+.win-pic{margin:0;border-radius:12px;overflow:hidden;box-shadow:0 14px 30px -18px rgba(0,0,0,.55)}
+.win-pic img{display:block;width:100%;height:auto;cursor:zoom-in}
+.win-txt h4{margin:8px 0 10px}
+.ir-tile{aspect-ratio:auto!important;display:flex;flex-direction:column}
+.ir-tile img{aspect-ratio:16/9;height:auto!important}
+.ir-tile span{position:static!important;background:#202124!important;padding:8px 10px!important}
+.ir-tile img{object-fit:contain!important;background:#202124}
 </style>
 </head>
 <body>
@@ -888,7 +912,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
   <blockquote class="pull">A formal degree in HR isn't a career switch for me. It's finally studying properly the subject I've been learning by observation since I was a child.</blockquote>
       </div>
       <div class="why-side reveal">
-        <figure class="polaroid" style="max-width:320px;align-self:center;margin-top:20px"><img src="images/prachi-mu.jpg" alt="Prachi at Masters' Union, Gurugram" width="783" height="900" loading="lazy"><figcaption>Masters' Union, Gurugram</figcaption></figure>
+        <figure class="polaroid" style="max-width:320px;align-self:center;margin-top:20px"><img src="images/prachi-mu-crop.jpg" alt="Prachi at Masters' Union, Gurugram" width="430" height="540" loading="lazy"><figcaption>Masters' Union, Gurugram</figcaption></figure>
       </div>
     </div>
   </div>
@@ -903,10 +927,10 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
       <p class="lead">Every move meant a new classroom and new unwritten rules. The grades held steady through all of them.</p>
     </div>
     <ol class="acad reveal">
-      <li style="--v:93.4"><span class="ac-yr">2019</span><div class="ac-card"><small>CLASS X · CBSE</small><b>93.4%</b><span class="ac-bar"><i></i></span><span class="ac-sch">DAV Public School</span><span class="ac-city">Pune</span></div></li>
-      <li style="--v:96.4"><span class="ac-yr">2021</span><div class="ac-card"><small>CLASS XII · CBSE · COMMERCE</small><b>96.4%</b><span class="ac-bar"><i></i></span><span class="ac-sch">Delhi Public School</span><span class="ac-city">Navi Mumbai</span></div></li>
+      <li style="--v:93.4"><span class="ac-yr">2019</span><div class="ac-card"><small>CLASS X · CBSE</small><b>93.4%</b><span class="ac-bar"><i></i></span><span class="ac-sch">DAV Public School</span><span class="ac-note">Merit scholarship</span><span class="ac-city">Pune</span></div></li>
+      <li style="--v:96.4"><span class="ac-yr">2021</span><div class="ac-card"><small>CLASS XII · CBSE · COMMERCE</small><b>96.4%</b><span class="ac-bar"><i></i></span><span class="ac-sch">Delhi Public School</span><span class="ac-note">Star Badge holder among 300 students · merit scholarship</span><span class="ac-city">Navi Mumbai</span></div></li>
       <li style="--v:90"><span class="ac-yr">2021 – 2024</span><div class="ac-card"><small>BCOM (HONS), BANKING</small><b>9.0 <em>CGPA</em></b><span class="ac-bar"><i></i></span><span class="ac-sch">Symbiosis College of Arts &amp; Commerce</span><span class="ac-city">Pune</span></div></li>
-      <li class="now" style="--v:35"><span class="ac-yr">2026 – present</span><div class="ac-card"><small>PGP · HR &amp; ORGANISATION STRATEGY</small><b>In progress</b><span class="ac-bar"><i></i></span><span class="ac-sch">Masters' Union</span><span class="ac-city">Gurugram</span></div></li>
+      <li class="now" style="--v:35"><span class="ac-yr">2026 – present</span><div class="ac-card"><small>PGP · HR &amp; ORGANISATION STRATEGY</small><b>In progress</b><span class="ac-bar"><i></i></span><span class="ac-sch">Masters' Union</span><span class="ac-note">30% merit scholarship (Rajni Thethi Scholarship for Women), among 500+ students</span><span class="ac-city">Gurugram</span></div></li>
     </ol>
   </div>
 </section>
@@ -993,27 +1017,42 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
           <p class="eyebrow">Jul 2023 – Feb 2024 · Pune</p>
           <h3>AIESEC</h3>
           <p class="role-meta">Corporate Relations Manager &amp; International Relationship Partner</p>
-          <div class="stats three">
-            <div><b data-count="15" data-pre="10–">10–15</b><span>candidates screened across recruitment drives</span></div>
+          <div class="stats">
+            <div><b data-count="5">5</b><span>recruitment drives supported with screening and interviews</span></div>
             <div><b>1</b><span>international intern onboarded into the team</span></div>
+            <div><b>5</b><span>countries on IR calls with AIESEC chapters</span></div>
             <div><b>B2B</b><span>pitched AIESEC to companies as a partner</span></div>
           </div>
           <ul class="bul">
-            <li>Helped screen candidates and coordinate interviews to grow the volunteer pool</li>
-            <li>Supported onboarding for new volunteers and an international intern</li>
+            <li>Supported 5 recruitment drives by assisting candidate screening and coordinating interviews for the volunteer pool</li>
+            <li>Helped new volunteers settle quickly into their teams through onboarding and member engagement</li>
+            <li>Coordinated the induction and onboarding of an international intern</li>
           </ul>
           <button type="button" class="btn flipbtn" aria-controls="flipAIESEC">Flip to the case ↻</button>
         </div>
         <div class="side b">
           <p class="eyebrow">The case</p>
           <div class="case">
-            <div><small>SITUATION</small><p>I screened candidates and helped onboard volunteers and an international intern who had just arrived in a new country.</p></div>
+            <div><small>SITUATION</small><p>Across 5 recruitment drives I screened candidates, and I helped onboard volunteers and an international intern who had just arrived in a new country.</p></div>
             <div><small>PEOPLE PROBLEM</small><p>The first weeks decide whether a newcomer settles in or stays on the edge of the team.</p></div>
             <div><small>WHAT I'D DESIGN NOW</small><p>A named buddy before day one, and a first-week plan the newcomer can see in advance.</p></div>
           </div>
           <span class="note">The last column is my proposal, not something I implemented.</span>
           <button type="button" class="btn flipbtn" aria-controls="flipAIESEC">Flip back ↻</button>
         </div>
+      </div>
+    </div>
+    <div class="ir reveal">
+      <div class="ir-head"><p class="eyebrow">International Relationship Partner · on camera</p><h3>IR calls with AIESEC chapters abroad</h3><p>I represented AIESEC in Pune on calls with chapters in the Netherlands, Turkey, Sri Lanka, Malaysia and Canada.</p></div>
+      <div class="ir-grid" data-srcs="images/aiesec/lc-amsterdam.jpg|images/aiesec/lc-istanbul.jpg|images/aiesec/lc-colombo.jpg|images/aiesec/ir-nov.jpg|images/aiesec/lc-malaysia.jpg|images/aiesec/lc-calgary.jpg|images/aiesec/ir-dec-b.jpg|images/aiesec/ir-dec-a.jpg">
+        <button type="button" class="ir-tile" data-i="0"><img src="images/aiesec/lc-amsterdam.jpg" alt="Prachi on an AIESEC IR call: LC Pune × LC Amsterdam, Oct 2023" loading="lazy"><span><b>LC Pune × LC Amsterdam</b>Oct 2023</span></button>
+        <button type="button" class="ir-tile" data-i="1"><img src="images/aiesec/lc-istanbul.jpg" alt="Prachi on an AIESEC IR call: Pune × Istanbul Asia, Nov 2023" loading="lazy"><span><b>Pune × Istanbul Asia</b>Nov 2023</span></button>
+        <button type="button" class="ir-tile" data-i="2"><img src="images/aiesec/lc-colombo.jpg" alt="Prachi on an AIESEC IR call: Pune × Colombo North, Nov 2023" loading="lazy"><span><b>Pune × Colombo North</b>Nov 2023</span></button>
+        <button type="button" class="ir-tile" data-i="3"><img src="images/aiesec/ir-nov.jpg" alt="Prachi on an AIESEC IR call: IR call, Nov 2023" loading="lazy"><span><b>IR call</b>Nov 2023</span></button>
+        <button type="button" class="ir-tile" data-i="4"><img src="images/aiesec/lc-malaysia.jpg" alt="Prachi on an AIESEC IR call: LC Pune × LC Malaysia, Nov 2023" loading="lazy"><span><b>LC Pune × LC Malaysia</b>Nov 2023</span></button>
+        <button type="button" class="ir-tile" data-i="5"><img src="images/aiesec/lc-calgary.jpg" alt="Prachi on an AIESEC IR call: LC Pune × LC Calgary, Dec 2023" loading="lazy"><span><b>LC Pune × LC Calgary</b>Dec 2023</span></button>
+        <button type="button" class="ir-tile" data-i="6"><img src="images/aiesec/ir-dec-b.jpg" alt="Prachi on an AIESEC IR call: IR call, Dec 2023" loading="lazy"><span><b>IR call</b>Dec 2023</span></button>
+        <button type="button" class="ir-tile" data-i="7"><img src="images/aiesec/ir-dec-a.jpg" alt="Prachi on an AIESEC IR call: IR call, Dec 2023" loading="lazy"><span><b>IR call</b>Dec 2023</span></button>
       </div>
     </div>
   </div>
@@ -1144,7 +1183,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
 
     <div class="cases-head reveal">
       <p class="eyebrow">Case files · thinking on a deadline</p>
-      <h3 style="font-size:clamp(28px,3.4vw,40px)">Eight case files, from HR to policy</h3>
+      <h3 style="font-size:clamp(28px,3.4vw,40px)">Nine case files, from HR to policy</h3>
       <p class="lead">Open a file to see the problem, our solution and how far we went.</p>
       <div class="filters" role="group" aria-label="Filter case files" style="margin:6px 0 0">
         <button type="button" aria-pressed="true" data-cf="all">All</button>
@@ -1183,6 +1222,17 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
       </div>
     </article>
 
+    <article class="cf win reveal" data-k="strat">
+      <figure class="win-pic"><img src="images/startup-weekend-babysure.jpg" alt="Team Baby Sure on stage at Masters' Union Startup Weekend with the 2nd-place cheque" loading="lazy" width="1080" height="809" data-view="images/startup-weekend-babysure.jpg" data-title="Startup Weekend · 2nd place"></figure>
+      <div class="win-txt">
+        <span class="cf-stamp">2ND PLACE</span>
+        <p class="cf-org">Startup Weekend · Masters' Union · Feb 2026</p>
+        <h4>Baby Sure: a first year, kept in one place</h4>
+        <p>Our team pitched Baby Sure, a digital scrapbook for a newborn. It keeps the baby's health information, medicines and photos in one place, and adds a guidance and advice platform for new parents.</p>
+        <p class="cf-built">Team Baby Sure placed second and won a ₹14,000 team prize.</p>
+      </div>
+    </article>
+
     <div class="cf-grid">
       <details class="cf reveal" data-k="hr">
         <summary><span class="cf-tab">XLRI Jamshedpur</span><span class="cf-round">Cleared Round 1</span><h4>War of Wits · HR flagship</h4><p>An algorithmic score for warehouse pickers lifts speed, but errors, injuries and new-joiner exits rise.</p><span class="cf-open">Open the file</span></summary>
@@ -1205,8 +1255,8 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
         <div class="cf-body"><p><b>Our solution · From a 92-Day Hole to a ₹1.79 Cr Engine.</b> A long-stay residency strategy for people whose calendars are empty in that season, led by competitive-exam aspirants on study stays, with freshers and creators next.</p><p class="cf-meta">Five-person team · built in one day</p><button type="button" class="deck-btn" data-deck="gostops" data-n="18" data-pad="2" data-pdf="decks/gostops-92-day-hole.pdf" data-title="From a 92-Day Hole to a ₹1.79 Cr Engine · goSTOPS"><span class="thumb" style="background-image:url(decks/gostops/s-01.jpg)"></span>Flip through our deck <small>18 slides</small></button></div>
       </details>
       <details class="cf reveal" data-k="odc">
-        <summary><span class="cf-tab">Masters' Union · ODC</span><span class="cf-round">Top 10 of 40</span><h4>Wow! Momo · One Day Challenge</h4><p>Pick the next FMCG category for Wow! Momo, and prove it can win there.</p><span class="cf-open">Open the file</span></summary>
-        <div class="cf-body"><p><b>Our solution · Wow! Munchies.</b> Baked, never-fried snacks in bold Asian street flavours for the 5 pm and late-night craving, carried by the momo memory that 850+ stores already built.</p><img class="cf-photo" src="images/wow-momo-pitch.jpg" alt="Prachi's team presenting the Wow! Munchies pitch" loading="lazy" width="720" height="1280"><p class="cf-meta">Consumer Behaviour · built in one day</p><button type="button" class="deck-btn" data-deck="munchies" data-n="17" data-pad="2" data-pdf="decks/wow-munchies.pdf" data-title="Wow! Munchies · Wow! Momo ODC"><span class="thumb" style="background-image:url(decks/munchies/s-01.jpg)"></span>Flip through our deck <small>17 slides</small></button></div>
+        <summary class="has-pic"><img class="cf-thumb" src="images/wow-momo-thumb.jpg" alt="Prachi's team presenting the Wow! Munchies pitch" loading="lazy"><span class="cf-tab">Masters' Union · ODC</span><span class="cf-round">Top 10 of 40</span><h4>Wow! Momo · One Day Challenge</h4><p>Pick the next FMCG category for Wow! Momo, and prove it can win there.</p><span class="cf-open">Open the file</span></summary>
+        <div class="cf-body"><p><b>Our solution · Wow! Munchies.</b> Baked, never-fried snacks in bold Asian street flavours for the 5 pm and late-night craving, carried by the momo memory that 850+ stores already built.</p><p class="cf-meta">Consumer Behaviour · built in one day</p><button type="button" class="deck-btn" data-deck="munchies" data-n="17" data-pad="2" data-pdf="decks/wow-munchies.pdf" data-title="Wow! Munchies · Wow! Momo ODC"><span class="thumb" style="background-image:url(decks/munchies/s-01.jpg)"></span>Flip through our deck <small>17 slides</small></button></div>
       </details>
       <details class="cf reveal" data-k="strat">
         <summary><span class="cf-tab">Unstop · Project Elevate</span><span class="cf-round">Submitted · solo</span><h4>Gud &amp; Ghee · The festival stall</h4><p>A family snack kitchen sells to strangers at a Lohri stall for the first time. How do they keep those buyers after the festival?</p><span class="cf-open">Open the file</span></summary>
@@ -1241,7 +1291,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
       </div>
       <div class="impact">
         <article class="im reveal"><button type="button" class="im-pic" data-view="images/hros-core-team.jpg" data-title="HROS Club · Meet the core team"><img src="images/hros-core-team.jpg" alt="Masters' Union HROS Club 'Meet the core team' post: Prachi Purohit, Core Member, Founding Batch" loading="lazy" style="object-position:50% 30%"></button><small>HROS CLUB · MASTERS' UNION</small><h4>Core Member, founding batch</h4><p>Part of the first core team of the HR &amp; OS club: people, culture, strategy.</p></article>
-        <article class="im reveal"><button type="button" class="im-pic" data-view="images/bny-volunteer-1.jpg|images/bny-volunteer-2.jpg" data-title="Bank of New York Pershing volunteering · SOFOSH, Pune"><img src="images/bny-volunteer-2.jpg" alt="Prachi in a BNY Volunteer t-shirt outside SOFOSH, Pune" loading="lazy" style="object-position:50% 62%"><span class="im-count">2 photos</span></button><small>BANK OF NEW YORK PERSHING · CSR</small><h4>Volunteering at SOFOSH</h4><p>Co-organised a Bank of New York Pershing volunteering drive supporting childcare at SOFOSH, Pune.</p></article>
+        <article class="im reveal"><button type="button" class="im-pic" data-view="images/bny-volunteer-1.jpg|images/bny-volunteer-2.jpg" data-title="Bank of New York Pershing volunteering · SOFOSH, Pune"><img src="images/bny-volunteer-2-crop.jpg" alt="Prachi in a BNY Volunteer t-shirt outside SOFOSH, Pune" loading="lazy" style="object-position:50% 20%"><span class="im-count">2 photos</span></button><small>BANK OF NEW YORK PERSHING · CSR</small><h4>Volunteering at SOFOSH</h4><p>Co-organised a Bank of New York Pershing volunteering drive supporting childcare at SOFOSH, Pune.</p></article>
         <article class="im reveal"><button type="button" class="im-pic" data-view="images/seed-balls.jpg" data-title="200 seed balls · community sustainability drive"><img src="images/seed-balls.jpg" alt="Prachi holding seed balls at a community sustainability drive" loading="lazy"></button><small>COMMUNITY · MAY 2026</small><h4>200 seed balls</h4><p>Made 200 seed balls in a community sustainability drive. <button type="button" class="cert-link" data-view="images/certs/seedball-volunteering.jpg" data-title="Volunteering certificate · seed ball making">See the certificate</button></p></article>
       </div>
     </div>
@@ -1342,7 +1392,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
 <section class="exit" id="exit">
   <div class="wrap">
     <div style="display:flex;flex-direction:column;gap:18px">
-      <figure class="polaroid exit-pol"><img src="images/prachi-window.jpg" alt="Prachi standing by a window, smiling" width="800" height="1000" loading="lazy"><figcaption>See you at the 1:1</figcaption></figure>
+      <figure class="polaroid exit-pol"><img src="images/prachi-window-crop.jpg" alt="Prachi standing by a window, smiling" width="510" height="640" loading="lazy"><figcaption>See you at the 1:1</figcaption></figure>
       <p class="eyebrow">Thanks for reading this far</p>
       <h2>That's my story so far. Shall we write the next chapter over a 1:1?</h2>
       <p>I’d like to start where HR meets the business: the processes people use every day, and how they feel using them. Fifteen minutes is enough to start.</p>
@@ -1411,7 +1461,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
     $('#agendaList').innerHTML=p.steps.map(function(s,i){return '<li style="animation-delay:'+(i*55)+'ms"><span>'+s[0]+'</span><div>'+s[1].replace(/&/g,'&amp;')+'</div></li>';}).join('');
     var c=$('#agendaCta');c.textContent=p.cta;c.href=p.href;c.removeAttribute('target');}
   $$('.plan').forEach(function(b){b.addEventListener('click',function(){renderPlan(b.dataset.plan);});});
-  $('#agendaCta').addEventListener('click',function(e){if(cur==='cv'){printCV(e);return;}document.body.classList.toggle('quick',cur==='quick');});
+  $('#agendaCta').addEventListener('click',function(e){if(cur==='cv'){printCV(e);return;}});
   $('#showAll').addEventListener('click',function(){document.body.classList.remove('quick');});
   renderPlan('quick');
 
@@ -1521,6 +1571,7 @@ function show(i){cur=Math.max(0,Math.min(n-1,i));img.src=src(cur);img.alt=title+
 var list=[],caps=[];
 function openV(o){list=o.srcs;caps=o.caps||[];n=list.length;title=o.title;d.classList.toggle('tall',!!o.tall);d.classList.toggle('doc',!!o.doc);var dx=document.getElementById('dvDocx');if(o.docx){dx.hidden=false;dx.href=o.docx;}else dx.hidden=true;document.getElementById('dvTitle').textContent=o.title;var pdf=document.getElementById('dvPdf');if(o.pdf){pdf.hidden=false;pdf.href=o.pdf;}else pdf.hidden=true;dots.innerHTML='';for(var i=0;i<n;i++){var t=document.createElement('button');t.type='button';t.setAttribute('aria-label','Item '+(i+1));(function(i){t.onclick=function(){show(i);};})(i);dots.appendChild(t);}d.showModal();show(o.start||0);}
 window.__openV=openV;
+document.querySelectorAll('.ir-grid').forEach(function(g){var a=g.dataset.srcs.split('|'),c=[].map.call(g.querySelectorAll('.ir-tile b'),function(x){return x.textContent;});g.querySelectorAll('.ir-tile').forEach(function(t){t.addEventListener('click',function(){openV({srcs:a,caps:c,title:'AIESEC IR calls',start:+t.dataset.i});});});});
 document.querySelectorAll('.deck-btn').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();var k=b.dataset.deck,nn=+b.dataset.n,pd=+(b.dataset.pad||1),a=[];for(var i=1;i<=nn;i++){var z=String(i);while(z.length<pd)z='0'+z;a.push('decks/'+k+'/s-'+z+'.jpg');}openV({srcs:a,title:b.dataset.title,pdf:b.dataset.pdf});});});
 document.querySelectorAll('[data-view]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();openV({srcs:b.dataset.view.split('|'),title:b.dataset.title});});});
 document.getElementById('dvPrev').onclick=function(){show(cur-1);};document.getElementById('dvNext').onclick=function(){show(cur+1);};document.getElementById('dvClose').onclick=function(){d.close();};
