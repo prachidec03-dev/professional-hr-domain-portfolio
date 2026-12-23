@@ -452,10 +452,6 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
 .sc-desk{position:absolute;left:0;right:0;bottom:0;height:160px;border-radius:0 0 28px 28px;background:linear-gradient(180deg,#9A7656 0,#9A7656 16px,#7C5C42 16px,#6B4E38 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.18);z-index:3}
 .sc-desk:after{content:"";position:absolute;left:0;right:0;top:16px;height:10px;background:linear-gradient(180deg,rgba(0,0,0,.25),transparent)}
 .sc-papers{position:absolute;left:44px;bottom:146px;width:70px;height:12px;background:#fff;border-radius:2px;box-shadow:0 -4px 0 #EDEFEA,0 -8px 0 #fff;transform:rotate(-4deg);z-index:4}
-.sc-mug{position:absolute;right:58px;bottom:150px;width:26px;height:30px;background:var(--teal);border-radius:3px 3px 8px 8px;z-index:4}
-.sc-mug:after{content:"";position:absolute;right:-10px;top:7px;width:10px;height:12px;border:3px solid var(--teal);border-left:0;border-radius:0 8px 8px 0}
-.sc-mug:before{content:"";position:absolute;left:8px;top:-16px;width:3px;height:12px;border-radius:2px;background:rgba(120,130,128,.35);box-shadow:7px -4px 0 rgba(120,130,128,.3);animation:steam 2.4s ease-in-out infinite}
-@keyframes steam{50%{transform:translateY(-5px);opacity:.3}}
 .bcase{position:absolute;left:155px;top:300px;width:150px;height:104px;z-index:5;perspective:500px}
 .case-body{position:absolute;left:0;right:0;bottom:0;height:78px;background:linear-gradient(180deg,#A9643A,#8E5130);border-radius:8px;box-shadow:0 14px 20px -12px rgba(0,0,0,.6),inset 0 -6px 0 rgba(0,0,0,.12)}
 .case-body:before{content:"";position:absolute;left:10px;right:10px;top:8px;bottom:8px;border:1.5px dashed rgba(255,230,200,.45);border-radius:5px}
@@ -568,7 +564,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
 .kit .item{transition:transform .2s,box-shadow .2s}
 .hero:before{animation:drift 18s ease-in-out infinite alternate}
 @keyframes drift{to{transform:translate3d(-14px,10px,0) scale(1.04)}}
-@media (prefers-reduced-motion:reduce){.hero:before,.sc-plant:after,.sc-mug:before,.sc-clock i{animation:none}}
+@media (prefers-reduced-motion:reduce){.hero:before,.sc-plant:after,.sc-clock i{animation:none}}
 @media (max-width:920px){.hero .wrap{grid-template-columns:1fr}.scene-wrap{max-width:460px;margin:0 auto}}
 .kit{align-items:start}
 #printer{--pw:min(380px,84vw,calc((100vh - 250px) / 1.414))}
@@ -689,22 +685,11 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
 .pc-cap{position:absolute;left:10px;right:34px;bottom:8px;font:700 17px/1.1 Caveat, cursive;color:#2F3D3A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pc-zoom{position:absolute;right:10px;bottom:8px;font-size:15px;color:var(--teal)}
 @media (max-width:640px){.pc-back{padding:10px}.pc-stamp{width:40px;height:48px;font-size:8px}.pc-mark{right:30px;top:34px;width:58px;height:58px;font-size:7px}.pc-back em{font-size:17px}}
-/* hero: chai mug + drawers */
-.sc-mug{position:absolute;left:370px;bottom:150px;width:40px;height:44px;padding:0;border:0;background:var(--teal);border-radius:4px 4px 12px 12px;z-index:6;cursor:pointer;transition:left .9s cubic-bezier(.2,.8,.2,1),transform .2s}
-.sc-mug:before{display:none}
-.sc-mug:after{content:"";position:absolute;right:-12px;top:9px;width:12px;height:16px;border:4px solid var(--teal);border-left:0;border-radius:0 10px 10px 0}
-.sc-mug:hover{transform:translateY(-2px)}
-.mug-l{position:absolute;left:0;right:0;top:15px;font:700 8px var(--mono);letter-spacing:.12em;color:#DDF1EC;text-align:center}
-.scene.card .sc-mug{left:210px}
+/* hero: a plain cup on the recruiter's desk (decor only) */
+.sc-cup{position:absolute;left:384px;bottom:146px;width:30px;height:32px;background:#F4F1EA;border-radius:3px 3px 10px 10px;box-shadow:inset 0 -5px 0 rgba(0,0,0,.08),0 4px 6px -3px rgba(0,0,0,.35);z-index:4;pointer-events:none}
+.sc-cup:after{content:"";position:absolute;right:-9px;top:7px;width:9px;height:12px;border:3px solid #F4F1EA;border-left:0;border-radius:0 8px 8px 0}
+.sc-cup:before{content:"";position:absolute;left:-5px;right:-5px;bottom:-4px;height:5px;border-radius:50%;background:#E3DED3}
 .scene.card .bcase{opacity:0;transform:translateY(40px) scale(.85);transition:opacity .4s .5s,transform .6s .4s}
-.steam{position:absolute;left:4px;right:4px;bottom:100%;height:70px;pointer-events:none}
-.steam i{position:absolute;bottom:0;width:6px;height:22px;border-radius:6px;background:rgba(150,160,158,.45);filter:blur(1px);animation:wisp 2.4s ease-in-out infinite}
-.steam i:nth-child(1){left:6px}.steam i:nth-child(2){left:16px;animation-delay:.6s}.steam i:nth-child(3){left:26px;animation-delay:1.2s}
-@keyframes wisp{0%{transform:translateY(0) scaleY(.6);opacity:0}30%{opacity:.8}100%{transform:translate(4px,-30px) scaleY(1.2);opacity:0}}
-.scene.warm .steam i{background:rgba(160,174,171,.8);width:12px;height:48px;filter:blur(2px);animation:rise .8s ease-out infinite}
-@keyframes rise{0%{transform:translateY(0) scale(.7);opacity:0}25%{opacity:1}100%{transform:translate(var(--x,0),-90px) scale(1.8);opacity:0}}
-.steam i:nth-child(1){--x:-8px}.steam i:nth-child(3){--x:8px}
-.scene.warm .sc-card .face{box-shadow:0 0 0 3px rgba(242,184,75,.6),0 0 40px 8px rgba(242,184,75,.45),0 26px 40px -22px rgba(20,32,30,.7)}
 .drawers{position:absolute;left:18px;right:18px;bottom:16px;height:96px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;z-index:5}
 .drawer{position:relative;padding:0;border:0;background:none;cursor:pointer;perspective:400px}
 .dr-face{position:absolute;inset:0;background:linear-gradient(180deg,#86644A,#76573F);border-radius:8px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.08),inset 0 -6px 0 rgba(0,0,0,.15),0 2px 0 rgba(0,0,0,.25);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .3s;z-index:2}
@@ -800,6 +785,39 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
 .ir-tile img{aspect-ratio:16/9;height:auto!important}
 .ir-tile span{position:static!important;background:#202124!important;padding:8px 10px!important}
 .ir-tile img{object-fit:contain!important;background:#202124}
+.intern{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px;align-items:center;margin-top:28px;padding:22px;border-radius:18px;background:var(--card,#fff);box-shadow:0 18px 40px -30px rgba(0,0,0,.45)}
+@media (max-width:720px){.intern{grid-template-columns:1fr}.intern-pic{max-width:300px;margin:0 auto}}
+.intern-pic{display:block;padding:0;border:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:none;transform:rotate(-1.5deg);box-shadow:0 14px 28px -16px rgba(0,0,0,.55)}
+.intern-pic img{display:block;width:100%;height:auto}
+.intern-txt h3{font-size:clamp(24px,2.6vw,32px);margin:6px 0 10px}
+.intern-txt>p:not(.eyebrow){color:var(--ink2);margin:0 0 16px}
+.intern-steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;counter-reset:st}
+@media (max-width:900px){.intern-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.intern-steps li{counter-increment:st;padding:12px;border-radius:12px;background:var(--coralSoft,#fde8e2);display:flex;flex-direction:column;gap:4px}
+.intern-steps li b{font:600 14px var(--sans)}
+.intern-steps li b::before{content:counter(st) " · ";color:var(--coralText,#b2452c)}
+.intern-steps li span{font-size:13px;line-height:1.4;color:var(--ink2)}
+.role-sub{margin:-6px 0 12px;font-size:13px;color:var(--ink2)}
+.letter{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:56px;align-items:center;margin-top:44px}
+@media (max-width:820px){.letter{grid-template-columns:1fr}}
+.letter-wall{position:relative;display:block;padding:0;border:0;border-radius:18px;overflow:hidden;cursor:zoom-in;box-shadow:0 22px 44px -28px rgba(0,0,0,.55);aspect-ratio:4/3;background:#ddd}
+.letter-wall img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.letter-wall:hover img{transform:scale(1.03)}
+.lw{position:relative;margin-bottom:30px}
+.letter-card{position:absolute;right:-4%;bottom:-34px;width:36%;padding:0;border:0;background:none;cursor:zoom-in;transform:rotate(5deg);transition:transform .35s;z-index:2}
+.letter-card img{width:100%;display:block;border-radius:10px;box-shadow:0 18px 30px -12px rgba(0,0,0,.55)}
+.letter-card:hover{transform:rotate(0) translateY(-6px) scale(1.04)}
+@media (max-width:820px){.letter-card{right:2%;bottom:-30px;width:42%}}
+.letter-txt h3{font-size:clamp(24px,2.6vw,32px);margin:6px 0 12px}
+.letter-quote{font:400 19px/1.5 var(--serif);margin:0 0 14px;padding-left:14px;border-left:3px solid var(--coral,#E5603E)}
+.letter-note{margin:0;color:var(--ink2)}
+.score{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:14px 0 6px}
+@media (max-width:700px){.score{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.score>div{padding:16px 14px;border-radius:14px;background:var(--ink,#14201E);color:#fff;display:flex;flex-direction:column;gap:4px}
+.score b{font:600 clamp(26px,3vw,36px)/1 var(--serif);color:#F2B84B}
+.score span{font:500 12px var(--mono);letter-spacing:.04em;color:#BFD3CE}
+.bignums{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
+.bignums small{font:500 11px var(--mono);color:var(--ink2)}
 </style>
 </head>
 <body>
@@ -839,8 +857,8 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
           <div class="bubble b2">Hello, Prachi!</div>
           <div class="sc-desk"></div>
           <span class="sc-papers"></span>
-          <button type="button" class="sc-mug" id="mug" aria-label="Warm the ID card with chai. The steam turns it over."><span class="steam" aria-hidden="true"><i></i><i></i><i></i></span><span class="mug-l">CHAI</span></button>
-          <div class="drawers">
+          <span class="sc-cup" aria-hidden="true"></span>
+      <div class="drawers">
             <button type="button" class="drawer" data-act="cv"><span class="dr-in" aria-hidden="true"><span class="dr-item paper"></span></span><span class="dr-face"><span class="dr-plate">Bring out my CV</span><span class="dr-handle"></span></span></button>
             <button type="button" class="drawer" data-act="book"><span class="dr-in" aria-hidden="true"><span class="dr-item cal"></span></span><span class="dr-face"><span class="dr-plate">Book a 1:1</span><span class="dr-handle"></span></span></button>
             <button type="button" class="drawer" data-act="li"><span class="dr-in" aria-hidden="true"><span class="dr-item card2"></span></span><span class="dr-face"><span class="dr-plate">Say hello</span><span class="dr-handle"></span></span></button>
@@ -859,7 +877,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
                 <span>PGP, HR &amp; Organisation Strategy · Masters' Union</span>
               </div>
               <div class="barcode" aria-hidden="true"></div>
-              <div class="tap">Warm me with chai ↓</div>
+              <div class="tap">Tap to flip ↻</div>
             </div>
             <div class="face back">
               <p class="eyebrow">Three things to know</p>
@@ -872,13 +890,13 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
           </div>
         </div>
       </div>
-      <div class="scene-ctrl"><p class="scene-hint" id="sceneHint">Tap the chai to turn the card</p><button type="button" class="replay" id="replay">↻ Replay</button></div>
+      <div class="scene-ctrl"><p class="scene-hint" id="sceneHint">Tap the card to flip it</p><button type="button" class="replay" id="replay">↻ Replay</button></div>
     </div>
 
     <div class="hero-copy">
       <p class="eyebrow">Welcome · a candidate file, opened on your desk</p>
       <h1><span class="sr">You’ve onboarded hundreds of people. I’d like to help design what they feel on day one, fill in during week one, and stay for in year three.</span><span aria-hidden="true">You’ve onboarded hundreds of people. <em>I’d like to help design what they <span class="type" id="typeTxt">feel on day one.</span><span class="caret"></span></em></span></h1>
-      <p class="positioning">Ops analyst turned HR student, bringing 12,000+ forms’ worth of precision to people work.</p>
+      <p class="positioning">1.5 years in banking ops. Now studying HR. Same eye for detail, pointed at people.</p>
       <div class="proof" aria-label="Proof points"><span class="chip">12,000+ IRS forms</span><span class="chip">&lt;4% error rate</span><span class="chip">2 live products</span><span class="chip">9.0 CGPA</span></div>
       <div class="plans" role="radiogroup" aria-label="Choose your visit">
         <button class="plan" type="button" role="radio" aria-checked="true" data-plan="quick"><small>2 MINUTES</small><b>Quick tour</b></button>
@@ -894,7 +912,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
   </div>
 </section>
 
-<div class="ticker" aria-label="Highlights"><div class="ticker-track"><span>12,000+ IRS forms</span><span>&lt;4% error rate</span><span>Same-day SLA</span><span>~110 requests a day</span><span>2 live products</span><span>₹0 → ~₹2 lakh in 2 months</span><span>Top 7 finalist · MDI Zero Hour</span><span>Top 20 of 85 · goSTOPS</span><span>Top 10 of 40 · Wow! Momo</span><span>9.0 CGPA</span><span aria-hidden="true">12,000+ IRS forms</span><span aria-hidden="true">&lt;4% error rate</span><span aria-hidden="true">Same-day SLA</span><span aria-hidden="true">~110 requests a day</span><span aria-hidden="true">2 live products</span><span aria-hidden="true">₹0 → ~₹2 lakh in 2 months</span><span aria-hidden="true">Top 7 finalist · MDI Zero Hour</span><span aria-hidden="true">Top 20 of 85 · goSTOPS</span><span aria-hidden="true">Top 10 of 40 · Wow! Momo</span><span aria-hidden="true">9.0 CGPA</span></div></div>
+<div class="ticker" aria-label="Highlights"><div class="ticker-track"><span>12,000+ IRS forms</span><span>&lt;4% error rate</span><span>Same-day SLA</span><span>110+ requests a day</span><span>2 live products</span><span>₹0 → ~₹2 lakh in 2 months</span><span>Top 7 finalist · MDI Zero Hour</span><span>Top 20 of 85 · goSTOPS</span><span>Top 10 of 40 · Wow! Momo</span><span>9.0 CGPA</span><span aria-hidden="true">12,000+ IRS forms</span><span aria-hidden="true">&lt;4% error rate</span><span aria-hidden="true">Same-day SLA</span><span aria-hidden="true">110+ requests a day</span><span aria-hidden="true">2 live products</span><span aria-hidden="true">₹0 → ~₹2 lakh in 2 months</span><span aria-hidden="true">Top 7 finalist · MDI Zero Hour</span><span aria-hidden="true">Top 20 of 85 · goSTOPS</span><span aria-hidden="true">Top 10 of 40 · Wow! Momo</span><span aria-hidden="true">9.0 CGPA</span></div></div>
 
 <div id="about">
 <!-- ORIENTATION -->
@@ -906,13 +924,23 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
     </div>
     <div class="why">
       <div class="why-text reveal">
-        <p>My interest in HR started long before formal business education. In Class 11, Business Studies gave a name to something I had been noticing for years: topics like staffing and motivation showed me that organisations have an entire function built around how people settle in, connect, grow and stay.</p>
-        <p>I had been noticing it because my family moved cities often while I was growing up. Each new school had its own unwritten rules, and I learned to watch who made a newcomer feel welcome, and why some places were easy to fit into while others weren't.</p>
-        <p>In the value chain, HR sits among the support functions. I believe employees sit right at the core. So I chose to understand the business first, through a BCom (Hons) in Banking and an operations role at Bank of New York Pershing, before specialising in HR.</p>
-  <blockquote class="pull">A formal degree in HR isn't a career switch for me. It's finally studying properly the subject I've been learning by observation since I was a child.</blockquote>
+        <p>I got hooked on HR in Class 11. Business Studies had chapters on staffing and motivation, and I realised there's a whole function built around how people settle in, connect, grow and stay.</p>
+        <p>I'd been noticing this for years. My family moved cities a lot, so I changed schools more than once. I learned to spot who made newcomers feel welcome, and why some places were easy to fit into.</p>
+        <p>But I wanted to understand the business first. So: BCom (Hons) in Banking, then 1.5 years in operations at Bank of New York Pershing. Now, a PGP in HR.</p>
+        <blockquote class="pull">HR isn't a switch for me. I'm finally studying what I've been watching since I was a kid.</blockquote>
       </div>
       <div class="why-side reveal">
-        <figure class="polaroid" style="max-width:320px;align-self:center;margin-top:20px"><img src="images/prachi-mu-crop.jpg" alt="Prachi at Masters' Union, Gurugram" width="430" height="540" loading="lazy"><figcaption>Masters' Union, Gurugram</figcaption></figure>
+        <figure class="polaroid" style="max-width:300px;align-self:center;margin-top:20px"><img src="images/prachi-mu-crop.jpg" alt="Prachi at Masters' Union, Gurugram" width="430" height="540" loading="lazy"><figcaption>Masters' Union, Gurugram</figcaption></figure>
+      </div>
+    </div>
+    <div class="letter reveal">
+      <div class="lw"><button type="button" class="letter-wall" data-view="images/letter-wall.jpg|images/letter-wall-2.jpg|images/letter-card.jpg" data-title="Letters to Future Self · Masters' Union"><img src="images/letter-wall.jpg" alt="The Letters to Future Self wall at Masters' Union, covered in coloured envelopes" loading="lazy"></button>
+      <button type="button" class="letter-card" data-view="images/letter-card.jpg|images/letter-wall.jpg|images/letter-wall-2.jpg" data-title="My letter to my future self"><img src="images/letter-card.jpg" alt="Prachi's handwritten 'I will' card from the Letters to Future Self wall" loading="lazy"></button></div>
+      <div class="letter-txt">
+        <p class="eyebrow">Letters to Future Self · Masters' Union</p>
+        <h3>The promise I pinned on the wall</h3>
+        <p class="letter-quote">“I will stay dedicated to the Masters' Union experience, step out of my orbit and make great connections. I want to build something that can solve people's problems &amp; make it the best year.”</p>
+        <p class="letter-note">Pinned up on campus, next to the rest of my batch's letters.</p>
       </div>
     </div>
   </div>
@@ -924,7 +952,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
     <div class="sec-head reveal">
       <span class="stage-tag coral"><b>01</b>ACADEMICS</span>
       <h2 class="sec">Four schools, three cities, one steady record</h2>
-      <p class="lead">Every move meant a new classroom and new unwritten rules. The grades held steady through all of them.</p>
+      <p class="lead">New city, new school, new rules. The grades stayed steady.</p>
     </div>
     <ol class="acad reveal">
       <li style="--v:93.4"><span class="ac-yr">2019</span><div class="ac-card"><small>CLASS X · CBSE</small><b>93.4%</b><span class="ac-bar"><i></i></span><span class="ac-sch">DAV Public School</span><span class="ac-note">Merit scholarship</span><span class="ac-city">Pune</span></div></li>
@@ -942,7 +970,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
     <div class="sec-head reveal">
       <span class="stage-tag"><b>02</b>EXPERIENCE · BANK OF NEW YORK PERSHING</span>
       <h2 class="sec">One teammate, three cities</h2>
-      <p class="lead">At Bank of New York Pershing I was the only Pune-based member of a team that sat in Chennai, on a shift that overlapped with the US.</p>
+      <p class="lead">I was the only Pune person in a team that sat in Chennai, on a shift that overlapped with the US.</p>
     </div>
     <div class="flip reveal" id="flipBNY">
       <div class="flip-inner">
@@ -950,16 +978,16 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
           <p class="eyebrow">Jul 2024 – Jan 2026 · Pune</p>
           <h3>Bank of New York Pershing</h3>
           <p class="role-meta">Client Processing Representative (Business Analyst)</p>
+          <p class="role-sub">Clearing and custody arm of BNY, a global US bank</p>
           <div class="stats">
             <div><b data-count="12000" data-post="+">12,000+</b><span>IRS-backed US tax forms processed and certified</span></div>
-            <div><b data-count="110" data-pre="~">~110</b><span>documentation requests handled a day</span></div>
+            <div><b data-count="110" data-post="+">110+</b><span>documentation requests a day</span></div>
             <div><b>&lt;4%</b><span>error rate on processed forms</span></div>
-            <div><b>Same-day</b><span>SLA compliance on requests</span></div>
+            <div><b data-count="300" data-post="+">300+</b><span>documentation issues resolved with other teams</span></div>
           </div>
           <ul class="bul">
-            <li>Prepared weekly quality reports that the US onshore team used in its reviews</li>
-            <li>Worked to US regulatory standards, where every form affected a real client's account</li>
-            <li>Resolved documentation discrepancies with cross-functional teams and tracked each to closure</li>
+            <li>Same-day SLA, even in peak season, by covering teammates' queues on top of mine</li>
+            <li>Every file audit-ready, with daily quality checks and weekly reports to the US team</li>
           </ul>
           <button type="button" class="btn flipbtn" aria-controls="flipBNY">Flip to the case ↻</button>
         </div>
@@ -1009,7 +1037,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
     <div class="sec-head reveal">
       <span class="stage-tag"><b>02</b>EXPERIENCE · AIESEC</span>
       <h2 class="sec">Choosing people, from the other side of the table</h2>
-      <p class="lead">Every card here is a case. Flip it to see the people problem underneath, and what I'd design for it now.</p>
+      <p class="lead">Flip the card to see the people problem behind it, and what I'd do about it now.</p>
     </div>
     <div class="flip reveal" id="flipAIESEC">
       <div class="flip-inner">
@@ -1018,22 +1046,21 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
           <h3>AIESEC</h3>
           <p class="role-meta">Corporate Relations Manager &amp; International Relationship Partner</p>
           <div class="stats">
-            <div><b data-count="5">5</b><span>recruitment drives supported with screening and interviews</span></div>
-            <div><b>1</b><span>international intern onboarded into the team</span></div>
-            <div><b>5</b><span>countries on IR calls with AIESEC chapters</span></div>
-            <div><b>B2B</b><span>pitched AIESEC to companies as a partner</span></div>
+            <div><b data-count="5">5</b><span>recruitment drives supported</span></div>
+            <div><b data-count="15" data-pre="10–">10–15</b><span>candidates screened, interviews set up</span></div>
+            <div><b data-count="8">8</b><span>calls with chapters in 5 countries</span></div>
+            <div><b data-count="3">3</b><span>months onboarding an intern from Vietnam</span></div>
           </div>
           <ul class="bul">
-            <li>Supported 5 recruitment drives by assisting candidate screening and coordinating interviews for the volunteer pool</li>
-            <li>Helped new volunteers settle quickly into their teams through onboarding and member engagement</li>
-            <li>Coordinated the induction and onboarding of an international intern</li>
+            <li>Screened candidates and set up interviews for final selection</li>
+            <li>Helped new volunteers settle into their teams faster</li>
           </ul>
           <button type="button" class="btn flipbtn" aria-controls="flipAIESEC">Flip to the case ↻</button>
         </div>
         <div class="side b">
           <p class="eyebrow">The case</p>
           <div class="case">
-            <div><small>SITUATION</small><p>Across 5 recruitment drives I screened candidates, and I helped onboard volunteers and an international intern who had just arrived in a new country.</p></div>
+            <div><small>SITUATION</small><p>I screened candidates across 5 drives, then helped new volunteers and an intern from Vietnam settle in.</p></div>
             <div><small>PEOPLE PROBLEM</small><p>The first weeks decide whether a newcomer settles in or stays on the edge of the team.</p></div>
             <div><small>WHAT I'D DESIGN NOW</small><p>A named buddy before day one, and a first-week plan the newcomer can see in advance.</p></div>
           </div>
@@ -1042,8 +1069,23 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
         </div>
       </div>
     </div>
+    <div class="intern reveal">
+      <button type="button" class="intern-pic" data-view="images/aiesec/minh-pune-airport.jpg" data-title="Picking up Minh at Pune airport"><img src="images/aiesec/minh-pune-airport.jpg" alt="Prachi with Minh, an AIESEC intern from Vietnam, at Pune airport" loading="lazy" width="720" height="1280"></button>
+      <div class="intern-txt">
+        <p class="eyebrow">Onboarding, start to finish · AIESEC Pune</p>
+        <h3>Minh's three months in Pune</h3>
+        <p>Minh flew in from Vietnam for a 3-month internship. I was with her from the interview to the day she flew home.</p>
+        <ol class="intern-steps">
+          <li><b>Interview</b><span>Coordinated from Pune while she was in Vietnam</span></li>
+          <li><b>Arrival</b><span>Picked her up at Pune airport</span></li>
+          <li><b>Settling in</b><span>Helped her find her feet in a new city and team</span></li>
+          <li><b>Departure</b><span>With her through all three months, until her flight home</span></li>
+        </ol>
+      </div>
+    </div>
+
     <div class="ir reveal">
-      <div class="ir-head"><p class="eyebrow">International Relationship Partner · on camera</p><h3>IR calls with AIESEC chapters abroad</h3><p>I represented AIESEC in Pune on calls with chapters in the Netherlands, Turkey, Sri Lanka, Malaysia and Canada.</p></div>
+      <div class="ir-head"><p class="eyebrow">International Relationship Partner · on camera</p><h3>8 calls. 5 countries. 3 months.</h3><p>I spoke for AIESEC Pune with chapters in the Netherlands, Turkey, Sri Lanka, Malaysia and Canada about exchange partnerships.</p></div>
       <div class="ir-grid" data-srcs="images/aiesec/lc-amsterdam.jpg|images/aiesec/lc-istanbul.jpg|images/aiesec/lc-colombo.jpg|images/aiesec/ir-nov.jpg|images/aiesec/lc-malaysia.jpg|images/aiesec/lc-calgary.jpg|images/aiesec/ir-dec-b.jpg|images/aiesec/ir-dec-a.jpg">
         <button type="button" class="ir-tile" data-i="0"><img src="images/aiesec/lc-amsterdam.jpg" alt="Prachi on an AIESEC IR call: LC Pune × LC Amsterdam, Oct 2023" loading="lazy"><span><b>LC Pune × LC Amsterdam</b>Oct 2023</span></button>
         <button type="button" class="ir-tile" data-i="1"><img src="images/aiesec/lc-istanbul.jpg" alt="Prachi on an AIESEC IR call: Pune × Istanbul Asia, Nov 2023" loading="lazy"><span><b>Pune × Istanbul Asia</b>Nov 2023</span></button>
@@ -1066,15 +1108,15 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
     <div class="sec-head reveal">
       <span class="stage-tag"><b>03</b>PRODUCTS · NOPE &amp; HOPE</span>
       <h2 class="sec">Trust starts before day one</h2>
-      <p class="lead">A candidate decides whether to trust an employer long before they join. I built a product about that moment. Try a round of its game first.</p>
+      <p class="lead">Candidates decide whether to trust a company long before they join. I built something for that moment. Play a round first.</p>
     </div>
     <div class="attract">
       <div class="card reveal" style="display:flex;flex-direction:column;gap:16px">
         <span class="status">Live · in beta</span>
         <h3 style="font-size:36px">Nope &amp; Hope</h3>
         <dl class="kv">
-          <dt>Problem</dt><dd>Freshers in India face fake job offers, and most applications get no reply and no reason.</dd>
-          <dt>Built</dt><dd>A scam check with a "report this sender" database, a CV-vs-job-ad check with a follow-up writer, an applications tracker and a daily game.</dd>
+          <dt>Problem</dt><dd>Freshers get fake job offers. Most applications get no reply, and no reason.</dd>
+          <dt>Built</dt><dd>A scam check, a CV-vs-job-ad check that works like an ATS, an applications tracker and a daily game.</dd>
           <dt>Why HR</dt><dd>Candidate experience is the first employee experience.</dd>
         </dl>
         <div data-gallery>
@@ -1113,10 +1155,11 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
         <span class="status">Live</span>
         <h3 style="font-size:36px">Window Safar</h3>
         <dl class="kv">
-          <dt>Idea</dt><dd>Virtual Indian train journeys: real window footage, regional songs, live weather at every station and a stamp book to fill.</dd>
-          <dt>Why</dt><dd>To see if a website could make people feel something, not just finish a task. Good workplaces do the same.</dd>
+          <dt>Idea</dt><dd>Virtual Indian train journeys: real window footage, live weather at every stop and region-matched film songs.</dd>
+          <dt>Why</dt><dd>I wanted to see if a website could make people feel something, not just finish a task. Good workplaces do that too.</dd>
+          <dt>Next</dt><dd>Affiliate links and UPI tips are live. A ₹149 yearly pass is planned, with 4 more routes.</dd>
         </dl>
-        <div class="bignum"><b data-count="81">81</b><span>people visited in its first month (Microsoft Clarity, 17 Oct – 15 Nov 2026), with ₹0 spent on marketing</span></div>
+        <div class="bignums"><div class="bignum"><b data-count="9">9</b><span>train journeys live</span></div><div class="bignum"><b data-count="81">81</b><span>visitors in month one, ₹0 on marketing<br><small>Microsoft Clarity, 17 Oct – 15 Nov 2026</small></span></div></div>
         <a class="btn ghost" href="https://windowsafar.com" target="_blank" rel="noopener" style="align-self:flex-start">Ride windowsafar.com ↗</a>
       </div>
       <div class="reveal" data-gallery>
@@ -1140,7 +1183,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="stage-tag"><b>04</b>CASES, CERTIFICATES &amp; IMPACT</span>
-      <h2 class="sec">Learning by building, and by competing</h2>
+      <h2 class="sec">Building, competing, learning</h2>
     </div>
     <div class="race reveal" id="race">
       <div class="race-left">
@@ -1173,7 +1216,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
       <div class="race-side">
         <p class="eyebrow">Team venture · Jul – Aug 2026</p>
         <h3>Retroadda: zero to ₹2 lakh in two months</h3>
-        <p>Our team ran a live RC-car dropshipping store for Masters' Union's Outclass Dropshipping Challenge. My lane: <b style="color:#fff">store operations and keeping the website running.</b></p>
+        <p>Our team ran a live RC-car dropshipping store for Masters' Union's Outclass Dropshipping Challenge. My lane: <b style="color:#fff">running the store, and handling offline orders at the dropshipping mela, from order to bill.</b></p>
         <div class="album" id="album" aria-roledescription="photo album">
           <div class="album-stack" id="albumStack" title="Click to flip through the album"></div>
           <div class="album-nav"><button type="button" id="albumPrev" aria-label="Previous photo">‹</button><span id="albumCount">1 / 3</span><button type="button" id="albumNext" aria-label="Next photo">›</button></div>
@@ -1184,12 +1227,18 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
     <div class="cases-head reveal">
       <p class="eyebrow">Case files · thinking on a deadline</p>
       <h3 style="font-size:clamp(28px,3.4vw,40px)">Nine case files, from HR to policy</h3>
-      <p class="lead">Open a file to see the problem, our solution and how far we went.</p>
+      <div class="score reveal">
+        <div><b>2nd</b><span>Startup Weekend</span></div>
+        <div><b data-count="7" data-pre="Top ">Top 7</b><span>MDI Zero Hour</span></div>
+        <div><b data-count="10" data-pre="Top ">Top 10</b><span>of 40 · Wow! Momo</span></div>
+        <div><b data-count="20" data-pre="Top ">Top 20</b><span>of 85 · goSTOPS</span></div>
+      </div>
+      <p class="lead">Pick a tab, then open a file: the problem, what we proposed, how far we got.</p>
       <div class="filters" role="group" aria-label="Filter case files" style="margin:6px 0 0">
         <button type="button" aria-pressed="true" data-cf="all">All</button>
-        <button type="button" aria-pressed="false" data-cf="hr">HR cases</button>
+        <button type="button" aria-pressed="false" data-cf="hr">HR</button>
         <button type="button" aria-pressed="false" data-cf="strat">Strategy &amp; policy</button>
-        <button type="button" aria-pressed="false" data-cf="odc">One Day Challenges</button>
+        <button type="button" aria-pressed="false" data-cf="odc">Marketing ODCs</button>
       </div>
     </div>
 
@@ -1198,13 +1247,13 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
         <span class="cf-stamp">TOP 7 · FINALIST</span>
         <p class="cf-org">Zero Hour 2026 · MDI Gurgaon · Delphique × 180 Degrees Consulting</p>
         <h4>Aangan: <em>Ek kamra. Ek rishta.</em></h4>
-        <p>Three rounds: a quiz, a pitch, then a live on-campus final among the top teams.</p>
+        <p>Quiz, pitch, then a live on-campus final. We made the top 7.</p>
         <ol class="cf-steps">
-          <li><b>Round 2 · the absurd idea.</b> We picked "Swimming Lessons for Fish" and argued it was serious: hatchery-raised fish released into Indian rivers have never swum against a current, so we pitched training them to survive release.</li>
-          <li><b>Final · Combo Auction.</b> With a ₹120 Cr budget we bid for our cards: elderly parents living alone, no safety net when income stops, barter only. Then a penalty card took away our partner.</li>
-          <li><b>Our answer · Aangan.</b> Parents living alone host a verified student in their spare room for no rent. In return, the student covers medicines, groceries and bills, and brings company and help. An SOS button alerts the police, family and a neighbour.</li>
+          <li><b>Round 2 · the absurd idea.</b> "Swimming Lessons for Fish." Sounds silly, but hatchery fish have never swum against a current. We pitched training them before release.</li>
+          <li><b>Final · Combo Auction.</b> ₹120 Cr to bid with. We got: elderly parents living alone, no income safety net, barter only. Then a penalty card took away our partner.</li>
+          <li><b>Our answer · Aangan.</b> Parents host a verified student in their spare room, rent-free. The student handles medicines, groceries and bills, and brings company. One SOS button alerts police, family and a neighbour.</li>
         </ol>
-        <p class="cf-built">We also built a clickable app prototype and a 40-second product film for the pitch.</p>
+        <p class="cf-built">Plus a clickable app prototype and a 40-second film.</p>
       </div>
       <div class="cf-feat-r" aria-hidden="true">
         <div class="cf-card">CUSTOMER<b>Elderly parents living alone</b></div>
@@ -1228,39 +1277,39 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
         <span class="cf-stamp">2ND PLACE</span>
         <p class="cf-org">Startup Weekend · Masters' Union · Feb 2026</p>
         <h4>Baby Sure: a first year, kept in one place</h4>
-        <p>Our team pitched Baby Sure, a digital scrapbook for a newborn. It keeps the baby's health information, medicines and photos in one place, and adds a guidance and advice platform for new parents.</p>
-        <p class="cf-built">Team Baby Sure placed second and won a ₹14,000 team prize.</p>
+        <p>A digital scrapbook for a newborn: health records, medicines and photos in one place, plus guidance and advice for new parents.</p>
+        <p class="cf-built">2nd place, ₹14,000 team prize.</p>
       </div>
     </article>
 
     <div class="cf-grid">
       <details class="cf reveal" data-k="hr">
         <summary><span class="cf-tab">XLRI Jamshedpur</span><span class="cf-round">Cleared Round 1</span><h4>War of Wits · HR flagship</h4><p>An algorithmic score for warehouse pickers lifts speed, but errors, injuries and new-joiner exits rise.</p><span class="cf-open">Open the file</span></summary>
-        <div class="cf-body"><p><b>Our solution · From PaceScore to FairPace.</b> Targets that change with tenure, private feedback instead of a public leaderboard, and supervisors retrained as coaches. A 90-day pilot first, within the same incentive budget.</p><p>Our numbers showed PaceScore was costing about ₹10.25 lakh a month once extra complaints, exits and incentives were counted.</p><p class="cf-meta">Team ABz of MU · four-person team · every number traced to the case data</p><button type="button" class="deck-btn" data-deck="wow" data-n="6" data-pdf="decks/fairpace-war-of-wits.pdf" data-title="From PaceScore to FairPace · War of Wits"><span class="thumb" style="background-image:url(decks/wow/s-1.jpg)"></span>Flip through our deck <small>6 slides</small></button></div>
+        <div class="cf-body"><p><b>Our solution · From PaceScore to FairPace.</b> Targets that grow with tenure, private feedback instead of a public leaderboard, supervisors as coaches. 90-day pilot, same incentive budget.</p><p>The hidden cost of PaceScore: about ₹10.25 lakh a month in complaints, exits and incentives.</p><p class="cf-meta">Team ABz of MU · four-person team · every number traced to the case data</p><button type="button" class="deck-btn" data-deck="wow" data-n="6" data-pdf="decks/fairpace-war-of-wits.pdf" data-title="From PaceScore to FairPace · War of Wits"><span class="thumb" style="background-image:url(decks/wow/s-1.jpg)"></span>Flip through our deck <small>6 slides</small></button></div>
       </details>
       <details class="cf reveal" data-k="hr">
         <summary><span class="cf-tab">NIT Tiruchirappalli</span><span class="cf-round">Shortlisted · Round 2</span><h4>Pravaran</h4><p>A rider death, a strike threat and an IPO, all at a 10-minute delivery company.</p><span class="cf-open">Open the file</span></summary>
-        <div class="cf-body"><p><b>Our solution · Closer, Not Faster.</b> Redraw delivery zones using real city traffic speeds, lease small dark stores in the gaps, and stop promising times riders can only meet by speeding. Supported by insurance, fairer incentives and a grievance process.</p><p class="cf-meta">Team HR Holmes · "The map told riders to go faster. We redrew the map."</p><button type="button" class="deck-btn" data-deck="swiftkart" data-n="6" data-pdf="decks/closer-not-faster.pdf" data-title="Closer, Not Faster · Pravaran"><span class="thumb" style="background-image:url(decks/swiftkart/s-1.jpg)"></span>Flip through our deck <small>6 slides</small></button></div>
+        <div class="cf-body"><p><b>Our solution · Closer, Not Faster.</b> Redraw delivery zones on real traffic speeds, add small dark stores in the gaps, and stop promising times riders can only hit by speeding. Plus insurance, fairer incentives and a grievance process.</p><p class="cf-meta">Team HR Holmes · "The map told riders to go faster. We redrew the map."</p><button type="button" class="deck-btn" data-deck="swiftkart" data-n="6" data-pdf="decks/closer-not-faster.pdf" data-title="Closer, Not Faster · Pravaran"><span class="thumb" style="background-image:url(decks/swiftkart/s-1.jpg)"></span>Flip through our deck <small>6 slides</small></button></div>
       </details>
       <details class="cf reveal" data-k="hr">
         <summary><span class="cf-tab">SIBM Pune</span><span class="cf-round">Video round</span><h4>RoleCall · The Productivity Paradox</h4><p>A CEO wants an AI productivity score and four office days a week at a 3,000-person tech firm.</p><span class="cf-open">Open the file</span></summary>
-        <div class="cf-body"><p><b>Our solution · "We don't need to see people more. We need to see the work better."</b> Split the single score into an Outcome Ledger and a Shadow Work Ledger, so the judgment-heavy work no system logs still counts. Replace the blanket four-day mandate with a three-day pilot for the teams that need it most, like new hires and cross-functional squads. Then equip managers: structured check-ins, a 90-day buddy for new joiners and calibration sessions.</p><p class="cf-meta">Team HR Detectives · pitched in character as Sherlock Holmes and Dr Watson</p><figure class="cf-vid"><video src="media/rolecall-hr-detectives.mp4" poster="media/rolecall-poster.jpg" controls playsinline preload="none"></video><figcaption>Our 3-minute RoleCall video</figcaption></figure></div>
+        <div class="cf-body"><p><b>Our solution · "We don't need to see people more. We need to see the work better."</b> Two ledgers instead of one score, so unlogged judgment work still counts. A three-day office pilot for teams that need it, like new hires. And better-equipped managers: check-ins, a 90-day buddy, calibration.</p><p class="cf-meta">Team HR Detectives · pitched in character as Sherlock Holmes and Dr Watson</p><figure class="cf-vid"><video src="media/rolecall-hr-detectives.mp4" poster="media/rolecall-poster.jpg" controls playsinline preload="none"></video><figcaption>Our 3-minute RoleCall video</figcaption></figure></div>
       </details>
       <details class="cf reveal" data-k="strat">
         <summary><span class="cf-tab">NSUT Delhi</span><span class="cf-round">Cleared quiz · Stage 2</span><h4>Maudrik V7.0 · policy case</h4><p>Design a 10-year national examination security architecture for India.</p><span class="cf-open">Open the file</span></summary>
-        <div class="cf-body"><p><b>Our solution · Make the Leak Worthless.</b> A new national institution assembles and delivers secure exam papers, while each exam body keeps academic control. Every exam runs on several confidential, equivalent versions, so one leak exposes one version, not a whole national exam. A shared tamper-evident record tracks every handover, and a ₹566 crore two-year pilot has to prove itself before the model expands.</p><p class="cf-meta">Consilium'26 · 10-slide policy deck</p><button type="button" class="deck-btn" data-deck="maudrik" data-n="10" data-pad="2" data-pdf="decks/make-the-leak-worthless.pdf" data-title="Make the Leak Worthless · Maudrik V7.0"><span class="thumb" style="background-image:url(decks/maudrik/s-01.jpg)"></span>Flip through our deck <small>10 slides</small></button></div>
+        <div class="cf-body"><p><b>Our solution · Make the Leak Worthless.</b> One national body handles secure paper delivery; exam bodies keep academic control. Every exam has several equivalent versions, so one leak exposes one version, not the whole exam. A tamper-evident record tracks every handover. ₹566 Cr, two-year pilot first.</p><p class="cf-meta">Consilium'26 · 10-slide policy deck</p><button type="button" class="deck-btn" data-deck="maudrik" data-n="10" data-pad="2" data-pdf="decks/make-the-leak-worthless.pdf" data-title="Make the Leak Worthless · Maudrik V7.0"><span class="thumb" style="background-image:url(decks/maudrik/s-01.jpg)"></span>Flip through our deck <small>10 slides</small></button></div>
       </details>
       <details class="cf reveal" data-k="odc">
         <summary><span class="cf-tab">Masters' Union · ODC</span><span class="cf-round">Top 20 of 85</span><h4>goSTOPS · One Day Challenge</h4><p>Fill a youth-hostel chain's beds in the July–September lull, without discounting.</p><span class="cf-open">Open the file</span></summary>
-        <div class="cf-body"><p><b>Our solution · From a 92-Day Hole to a ₹1.79 Cr Engine.</b> A long-stay residency strategy for people whose calendars are empty in that season, led by competitive-exam aspirants on study stays, with freshers and creators next.</p><p class="cf-meta">Five-person team · built in one day</p><button type="button" class="deck-btn" data-deck="gostops" data-n="18" data-pad="2" data-pdf="decks/gostops-92-day-hole.pdf" data-title="From a 92-Day Hole to a ₹1.79 Cr Engine · goSTOPS"><span class="thumb" style="background-image:url(decks/gostops/s-01.jpg)"></span>Flip through our deck <small>18 slides</small></button></div>
+        <div class="cf-body"><p><b>Our solution · From a 92-Day Hole to a ₹1.79 Cr Engine.</b> Long stays for people who are free that season: exam aspirants on study stays first, then freshers and creators.</p><p class="cf-meta">Five-person team · built in one day</p><button type="button" class="deck-btn" data-deck="gostops" data-n="18" data-pad="2" data-pdf="decks/gostops-92-day-hole.pdf" data-title="From a 92-Day Hole to a ₹1.79 Cr Engine · goSTOPS"><span class="thumb" style="background-image:url(decks/gostops/s-01.jpg)"></span>Flip through our deck <small>18 slides</small></button></div>
       </details>
       <details class="cf reveal" data-k="odc">
         <summary class="has-pic"><img class="cf-thumb" src="images/wow-momo-thumb.jpg" alt="Prachi's team presenting the Wow! Munchies pitch" loading="lazy"><span class="cf-tab">Masters' Union · ODC</span><span class="cf-round">Top 10 of 40</span><h4>Wow! Momo · One Day Challenge</h4><p>Pick the next FMCG category for Wow! Momo, and prove it can win there.</p><span class="cf-open">Open the file</span></summary>
-        <div class="cf-body"><p><b>Our solution · Wow! Munchies.</b> Baked, never-fried snacks in bold Asian street flavours for the 5 pm and late-night craving, carried by the momo memory that 850+ stores already built.</p><p class="cf-meta">Consumer Behaviour · built in one day</p><button type="button" class="deck-btn" data-deck="munchies" data-n="17" data-pad="2" data-pdf="decks/wow-munchies.pdf" data-title="Wow! Munchies · Wow! Momo ODC"><span class="thumb" style="background-image:url(decks/munchies/s-01.jpg)"></span>Flip through our deck <small>17 slides</small></button></div>
+        <div class="cf-body"><p><b>Our solution · Wow! Munchies.</b> Baked, never fried, bold Asian street flavours for the 5 pm and late-night craving, riding on the brand 850+ stores already built.</p><p class="cf-meta">Consumer Behaviour · built in one day</p><button type="button" class="deck-btn" data-deck="munchies" data-n="17" data-pad="2" data-pdf="decks/wow-munchies.pdf" data-title="Wow! Munchies · Wow! Momo ODC"><span class="thumb" style="background-image:url(decks/munchies/s-01.jpg)"></span>Flip through our deck <small>17 slides</small></button></div>
       </details>
       <details class="cf reveal" data-k="strat">
         <summary><span class="cf-tab">Unstop · Project Elevate</span><span class="cf-round">Submitted · solo</span><h4>Gud &amp; Ghee · The festival stall</h4><p>A family snack kitchen sells to strangers at a Lohri stall for the first time. How do they keep those buyers after the festival?</p><span class="cf-open">Open the file</span></summary>
-        <div class="cf-body"><p><b>Our solution · Win them at the stall. Keep them with the dabba.</b> A ₹79 taster pack lowers the risk of a first try, and most of the 75 kg made for the weekend is long-life sweets, so little goes to waste. Buyers then get a ₹99 steel Refill Dabba and a weekly Society Snack Day on WhatsApp, which turns nearby families into monthly reorders.</p><p class="cf-meta">Solo entry · Case 5 · result awaited</p><button type="button" class="deck-btn" data-deck="elevate" data-n="10" data-pad="2" data-pdf="decks/gud-and-ghee-festival-stall.pdf" data-title="Win them at the stall. Keep them with the dabba. · Project Elevate"><span class="thumb" style="background-image:url(decks/elevate/s-01.jpg)"></span>Flip through my deck <small>10 slides</small></button></div>
+        <div class="cf-body"><p><b>My solution · Win them at the stall. Keep them with the dabba.</b> A ₹79 taster pack for the first try, mostly long-life sweets so little goes to waste. Then a ₹99 steel Refill Dabba and a weekly Society Snack Day on WhatsApp to turn buyers into monthly reorders.</p><p class="cf-meta">Solo entry · Case 5 · result awaited</p><button type="button" class="deck-btn" data-deck="elevate" data-n="10" data-pad="2" data-pdf="decks/gud-and-ghee-festival-stall.pdf" data-title="Win them at the stall. Keep them with the dabba. · Project Elevate"><span class="thumb" style="background-image:url(decks/elevate/s-01.jpg)"></span>Flip through my deck <small>10 slides</small></button></div>
       </details>
     </div>
 
@@ -1280,19 +1329,19 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
         <div style="display:flex;flex-direction:column;gap:14px">
           <p class="eyebrow">HROS Club · Masters’ Union · club core team</p>
           <h3 style="font-size:clamp(26px,2.8vw,34px);margin:0">THE HUMAN FACTOR: the club’s first external event</h3>
-          <p style="margin:0;color:var(--ink2)">The HR &amp; OS club and its programme are both in their first year. I’m part of the first core team, and I helped take its first inter-college event from an idea to open registrations.</p>
+          <p style="margin:0;color:var(--ink2)">The club is in its first year, and so is its first inter-college event. I'm on the core team, and helped take it from idea to open registrations.</p>
           <ol class="hf-steps">
-            <li><span>01</span><div>Helped plan a People &amp; Culture case challenge, modelled on the formats other clubs run</div></li>
-            <li><span>02</span><div>Opened registrations to other colleges: an online first round, then an offline round at Masters’ Union</div></li>
+            <li><span>01</span><div>Helped plan a People &amp; Culture case challenge</div></li>
+            <li><span>02</span><div>Online round for other colleges, then an offline final at Masters’ Union</div></li>
           </ol>
           <p class="cf-meta">Also drafted the club’s vision and future-plans note</p>
         </div>
         <figure class="hf-fig" style="margin:0;display:flex;flex-direction:column;gap:8px"><button type="button" class="hf-pic" data-view="images/human-factor-event.jpg" data-title="THE HUMAN FACTOR · Masters' Union" style="border:0;padding:0;cursor:zoom-in"><img src="images/human-factor-event.jpg" alt="Prachi with the team at THE HUMAN FACTOR: The People and Culture Challenge, in front of the event check-in screen at Masters' Union" loading="lazy" width="1400" height="1050"></button><figcaption class="cf-meta">THE HUMAN FACTOR, at Masters’ Union</figcaption></figure>
       </div>
       <div class="impact">
-        <article class="im reveal"><button type="button" class="im-pic" data-view="images/hros-core-team.jpg" data-title="HROS Club · Meet the core team"><img src="images/hros-core-team.jpg" alt="Masters' Union HROS Club 'Meet the core team' post: Prachi Purohit, Core Member, Founding Batch" loading="lazy" style="object-position:50% 30%"></button><small>HROS CLUB · MASTERS' UNION</small><h4>Core team member, founding batch</h4><p>Part of the first core team of the HR &amp; OS club, helping plan inter-college events and sponsorship outreach.</p></article>
-        <article class="im reveal"><button type="button" class="im-pic" data-view="images/bny-volunteer-1.jpg|images/bny-volunteer-2.jpg" data-title="Bank of New York Pershing volunteering · SOFOSH, Pune"><img src="images/bny-volunteer-2-crop.jpg" alt="Prachi in a BNY Volunteer t-shirt outside SOFOSH, Pune" loading="lazy" style="object-position:50% 20%"><span class="im-count">2 photos</span></button><small>BANK OF NEW YORK PERSHING · CSR</small><h4>Volunteering at SOFOSH</h4><p>Co-organised a Bank of New York Pershing volunteering drive supporting childcare at SOFOSH, Pune.</p></article>
-        <article class="im reveal"><button type="button" class="im-pic" data-view="images/seed-balls.jpg" data-title="200 seed balls · community sustainability drive"><img src="images/seed-balls.jpg" alt="Prachi holding seed balls at a community sustainability drive" loading="lazy"></button><small>COMMUNITY · MAY 2026</small><h4>200 seed balls</h4><p>Made 200 seed balls in a community sustainability drive. <button type="button" class="cert-link" data-view="images/certs/seedball-volunteering.jpg" data-title="Volunteering certificate · seed ball making">See the certificate</button></p></article>
+        <article class="im reveal"><button type="button" class="im-pic" data-view="images/hros-core-team.jpg" data-title="HROS Club · Meet the core team"><img src="images/hros-core-team.jpg" alt="Masters' Union HROS Club 'Meet the core team' post: Prachi Purohit, Core Member, Founding Batch" loading="lazy" style="object-position:50% 30%"></button><small>HROS CLUB · MASTERS' UNION</small><h4>Core team member, founding batch</h4><p>Planning inter-college events and sponsorship outreach.</p></article>
+        <article class="im reveal"><button type="button" class="im-pic" data-view="images/bny-volunteer-1.jpg|images/bny-volunteer-2.jpg" data-title="Bank of New York Pershing volunteering · SOFOSH, Pune"><img src="images/bny-volunteer-2-crop.jpg" alt="Prachi in a BNY Volunteer t-shirt outside SOFOSH, Pune" loading="lazy" style="object-position:50% 20%"><span class="im-count">2 photos</span></button><small>BANK OF NEW YORK PERSHING · CSR</small><h4>Volunteering at SOFOSH</h4><p>Co-organised a CSR drive supporting childcare at SOFOSH, Pune.</p></article>
+        <article class="im reveal"><button type="button" class="im-pic" data-view="images/seed-balls.jpg" data-title="200 seed balls · community sustainability drive"><img src="images/seed-balls.jpg" alt="Prachi holding seed balls at a community sustainability drive" loading="lazy"></button><small>COMMUNITY · MAY 2026</small><h4>200 seed balls</h4><p>For a community sustainability drive. <button type="button" class="cert-link" data-view="images/certs/seedball-volunteering.jpg" data-title="Volunteering certificate · seed ball making">See the certificate</button></p></article>
       </div>
     </div>
   </div>
@@ -1309,7 +1358,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
     <div class="dusk-copy">
       <p class="eyebrow">05 · Plates and places</p>
       <h2>Beyond work</h2>
-      <p>The laptop closes, the window opens. Here is what fills my evenings: new cities, and whatever they're cooking.</p>
+      <p>Laptop closed, window open. New cities, and whatever they're cooking.</p>
     </div>
   </div>
 </section>
@@ -1321,8 +1370,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
       <div class="reveal" style="display:flex;flex-direction:column;gap:18px">
         <p class="eyebrow">Off the clock · plates</p>
         <h2 class="sec" style="font-size:clamp(30px,3.8vw,44px)">A taste for new cities</h2>
-        <p class="lead">I'm interested in cooking, and the first thing I do in a new city is try what it eats. Most recently, that meant rolling sushi at a workshop at Masters' Union.</p>
-        <p class="lead">It's also why every Window Safar route puts the local food on your table. Below are a few plates and places from my travels, sent as postcards.</p>
+        <p class="lead">I love cooking, and the first thing I do in a new city is try the local food. Latest: rolling sushi at a workshop at Masters' Union. It's also why every Window Safar route puts local food on your table.</p>
         <div class="food-chips"><button type="button" class="chip" data-tip="Learning by doing, apron on.">Cooking</button><button type="button" class="chip" data-tip="Every new city starts with its local food.">Food from new cities</button></div>
         <p class="food-tip" id="foodTip" aria-live="polite">Tap a tag.</p>
       </div>
@@ -1373,15 +1421,15 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
       <div class="sec-head reveal">
         <p class="eyebrow">Your handbook</p>
         <h2 class="sec" style="font-size:clamp(28px,3.4vw,40px)">Working with me: a manual</h2>
-        <p class="lead">Some teams ask new joiners for a "manual of me". Here is mine: three beliefs, each with the evidence behind it.</p>
+        <p class="lead">Some teams ask new joiners for a "manual of me". Here's mine: three beliefs, with proof.</p>
       </div>
       <div class="manual">
         <details class="m-card reveal"><summary><span class="n">BELIEF 01</span><h3>Trust starts before day one.</h3><span class="more">See the evidence</span></summary>
-          <div class="ev"><p>Candidates judge an employer by how hiring treats them: the offer they receive, the reply they never got. That is why I built Nope &amp; Hope.</p><span class="src">Evidence · Nope &amp; Hope, AIESEC</span></div></details>
+          <div class="ev"><p>Candidates judge a company by how hiring treats them: the fake offer, the reply that never came. That's why I built Nope &amp; Hope.</p><span class="src">Evidence · Nope &amp; Hope, AIESEC</span></div></details>
         <details class="m-card reveal"><summary><span class="n">BELIEF 02</span><h3>Accuracy is a form of care.</h3><span class="more">See the evidence</span></summary>
-          <div class="ev"><p>At Bank of New York Pershing, every one of 12,000+ tax forms affected a real client's account, and I kept the error rate under 4%. Pay, records and policies only earn trust when they are right every time.</p><span class="src">Evidence · Bank of New York Pershing</span></div></details>
+          <div class="ev"><p>12,000+ tax forms at Bank of New York Pershing, each one a real client's account, under 4% error. Pay, records and policies only earn trust when they're right every time.</p><span class="src">Evidence · Bank of New York Pershing</span></div></details>
         <details class="m-card reveal"><summary><span class="n">BELIEF 03</span><h3>Distance is a design problem.</h3><span class="more">See the evidence</span></summary>
-          <div class="ev"><p>As the only Pune-based member of a Chennai team serving the US, I saw how easily one person drops out of sight. Connection has to be built on purpose.</p><span class="src">Evidence · Bank of New York Pershing, <a href="article.html">my article</a></span></div></details>
+          <div class="ev"><p>Only Pune person in a Chennai team serving the US. I saw how easily one person drops out of sight. Connection has to be built on purpose.</p><span class="src">Evidence · Bank of New York Pershing, <a href="article.html">my article</a></span></div></details>
       </div>
     </div>
   </div>
@@ -1394,22 +1442,22 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
     <div style="display:flex;flex-direction:column;gap:18px">
       <figure class="polaroid exit-pol"><img src="images/prachi-window-crop.jpg" alt="Prachi standing by a window, smiling" width="510" height="640" loading="lazy"><figcaption>See you at the 1:1</figcaption></figure>
       <p class="eyebrow">Thanks for reading this far</p>
-      <h2>That's my story so far. Shall we write the next chapter over a 1:1?</h2>
-      <p>I’d like to start where HR meets the business: the processes people use every day, and how they feel using them. Fifteen minutes is enough to start.</p>
+      <h2>That's my story so far. Let's talk over a 1:1?</h2>
+      <p>I want to start where HR meets the business: the processes people use every day, and how they feel using them. 15 minutes is enough.</p>
     </div>
     <div class="contact-list">
       <a href="mailto:prachi.purohit2027@mastersunion.org?subject=15-minute%201%3A1%20from%20your%20portfolio"><span><small>EMAIL · BOOK 15 MINUTES</small>prachi.purohit2027@mastersunion.org</span><button type="button" class="copybtn" id="copyEmail">Copy</button></a>
       <a href="https://www.linkedin.com/in/prachi-purohit-a1151324b/" target="_blank" rel="noopener"><span><small>LINKEDIN</small>in/prachi-purohit-a1151324b</span><span aria-hidden="true">↗</span></a>
-      <a href="resume.pdf?v=11" data-print><span><small>RESUME · HR CV</small>Open the drawer: the one-page version, ready for your shortlist</span><span aria-hidden="true">↗</span></a>
+      <a href="resume.pdf?v=13" data-print><span><small>RESUME · HR CV</small>Open the drawer: the one-page version, ready for your shortlist</span><span aria-hidden="true">↗</span></a>
     </div>
   </div>
 </section>
 <footer><div class="wrap">© 2026 Prachi Purohit · Designed by me, built with AI tools · Every number on this page is mine to explain in an interview.</div></footer>
 
 <dialog id="printer" aria-label="Printing Prachi's CV"><div class="pr" id="pr">
-  <div class="pr-paper"><img src="images/cv-page.jpg?v=11" alt="Prachi Purohit's one-page HR CV" width="910" height="1287"></div>
+  <div class="pr-paper"><img src="images/cv-page.jpg?v=13" alt="Prachi Purohit's one-page HR CV" width="910" height="1287"></div>
   <div class="pr-top"><span class="pr-plate">HR CV · LATEST VERSION</span><span class="led" aria-hidden="true"></span></div>
-  <div class="pr-acts"><button type="button" class="dl" id="prFull">See full size</button><a class="op" href="resume.pdf?v=11" target="_blank" rel="noopener">PDF ↗</a><a class="op" href="resume.docx?v=11" download="Prachi_Purohit_HR_CV.docx">Word (.docx) ↓</a><button type="button" class="cl" id="prClose">Close</button></div>
+  <div class="pr-acts"><button type="button" class="dl" id="prFull">See full size</button><a class="op" href="resume.pdf?v=13" target="_blank" rel="noopener">PDF ↗</a><a class="op" href="resume.docx?v=13" download="Prachi_Purohit_HR_CV.docx">Word (.docx) ↓</a><button type="button" class="cl" id="prClose">Close</button></div>
   <p class="pr-note" id="prNote">Printing…</p>
 </div></dialog>
 <script>
@@ -1426,9 +1474,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
     var seq=[[250,'ask'],[1300,'open'],[1900,'folder-up'],[2700,'card'],[3500,'hello']];
     seq.forEach(function(x){timers.push(setTimeout(function(){scene.classList.add(x[1]);if(x[1]==='hello'){$('#sceneHint').classList.add('on');}},x[0]));});}
   play();$('#replay').addEventListener('click',play);
-  var warming=false;
-  function warm(){if(warming)return;warming=true;scene.classList.add('warm');setTimeout(function(){badge.classList.toggle('flipped');},reduce?0:650);setTimeout(function(){scene.classList.remove('warm');warming=false;},reduce?50:1500);}
-  badge.addEventListener('click',warm);$('#mug').addEventListener('click',warm);
+  badge.addEventListener('click',function(){badge.classList.toggle('flipped');});
   $$('.drawer').forEach(function(d){d.addEventListener('click',function(e){$$('.drawer').forEach(function(x){if(x!==d)x.classList.remove('out');});d.classList.add('out');var a=d.dataset.act;
     setTimeout(function(){if(a==='cv')printCV();else if(a==='book'){document.getElementById('exit').scrollIntoView({behavior:reduce?'auto':'smooth'});}else window.open('https://www.linkedin.com/in/prachi-purohit-a1151324b/','_blank','noopener');setTimeout(function(){d.classList.remove('out');},900);},reduce?0:650);});});
   badge.addEventListener('pointermove',function(e){var r=badge.getBoundingClientRect(),hx=(e.clientX-r.left)/r.width,hy=(e.clientY-r.top)/r.height;badge.style.setProperty('--hx',hx*100+'%');badge.style.setProperty('--hy',hy*100+'%');badge.style.setProperty('--hp',(hx*100)+'%');});
@@ -1441,19 +1487,19 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
 
   /* printer */
   var prD=$('#printer'),pr=$('#pr'),prT=[];
-  function printCV(e){if(e)e.preventDefault();if(!prD.showModal){window.open('resume.pdf?v=11','_blank');return;}prT.forEach(clearTimeout);pr.className='pr';$('#prNote').textContent='Pulling it out of the drawer…';prD.showModal();
+  function printCV(e){if(e)e.preventDefault();if(!prD.showModal){window.open('resume.pdf?v=13','_blank');return;}prT.forEach(clearTimeout);pr.className='pr';$('#prNote').textContent='Pulling it out of the drawer…';prD.showModal();
     prT.push(setTimeout(function(){pr.classList.add('printing');},350));
     prT.push(setTimeout(function(){pr.classList.add('done');$('#prNote').textContent='Here it is: one page. Open it full size, as a PDF, or in Word.';},reduce?400:3100));}
   $$('[data-print]').forEach(function(b){b.addEventListener('click',printCV);});
   $('#prClose').addEventListener('click',function(){prD.close();});
-  $('#prFull').addEventListener('click',function(){prD.close();if(window.__openV)window.__openV({srcs:['images/cv-full.jpg?v=11'],title:'Prachi Purohit · HR CV',pdf:'resume.pdf?v=11',docx:'resume.docx?v=11',doc:true});});
+  $('#prFull').addEventListener('click',function(){prD.close();if(window.__openV)window.__openV({srcs:['images/cv-full.jpg?v=13'],title:'Prachi Purohit · HR CV',pdf:'resume.pdf?v=13',docx:'resume.docx?v=13',doc:true});});
   prD.addEventListener('click',function(e){if(e.target===prD)prD.close();});
 
   /* plans */
   var plans={
-    quick:{title:'Quick tour',cta:'Start the quick tour →',href:'#why',steps:[['0:00','Why I chose HR'],['0:20','Experience: flip the Bank of New York Pershing and AIESEC cards'],['0:50','Products: play one round of Spot the Scam'],['1:20','Cases: race Retroadda to ₹2 lakh and open the MDI file'],['1:50','Book a 15-minute 1:1']]},
-    full:{title:'The full story',cta:'Start the full story →',href:'#why',steps:[['01','Background: why HR, and my academics'],['02','Experience: Bank of New York Pershing, my article and AIESEC'],['03','Products: Nope & Hope and Window Safar'],['04','Cases & wins: Retroadda, case files, certificates, impact'],['05','Beyond work: postcards, food and my working manual']]},
-    cv:{title:'Just the CV',cta:'Bring out my CV →',href:'resume.pdf?v=11',steps:[['Now','The latest one-page HR CV, ready for your shortlist'],['Later','Come back for the stories behind the bullet points']]}
+    quick:{title:'Quick tour',cta:'Start the quick tour →',href:'#why',steps:[['0:00','Why HR, and my letter to my future self'],['0:20','Experience: flip the Bank of New York Pershing and AIESEC cards'],['0:50','Products: play one round of Spot the Scam'],['1:20','Cases: race Retroadda to ₹2 lakh and open the MDI file'],['1:50','Book a 15-minute 1:1']]},
+    full:{title:'The full story',cta:'Start the full story →',href:'#why',steps:[['01','Background: why HR, my letter, my academics'],['02','Experience: Bank of New York Pershing, my article and AIESEC'],['03','Products: Nope & Hope and Window Safar'],['04','Cases & wins: Retroadda, case files, certificates, impact'],['05','Beyond work: postcards, food and my working manual']]},
+    cv:{title:'Just the CV',cta:'Bring out my CV →',href:'resume.pdf?v=13',steps:[['Now','The latest one-page HR CV, ready for your shortlist'],['Later','Come back for the stories behind the bullet points']]}
   };
   var cur='quick';
   function renderPlan(k){cur=k;$$('.plan').forEach(function(b){b.setAttribute('aria-checked',b.dataset.plan===k?'true':'false');});var p=plans[k];
@@ -1484,7 +1530,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
   if('IntersectionObserver' in window&&!reduce){
     var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;co.unobserve(e.target);var el=e.target,to=+el.dataset.count,pre=el.dataset.pre||'',post=el.dataset.post||'',t0=performance.now();
       if(pre==='10–'){return;}
-      (function step(t){var k=Math.min(1,(t-t0)/1200),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=pre+fmt(v)+post;if(k<1)requestAnimationFrame(step);})(t0);});},{threshold:.6});
+      (function step(t){var k=Math.max(0,Math.min(1,(t-t0)/1200)),v=Math.round(to*(1-Math.pow(1-k,3)));el.textContent=pre+fmt(v)+post;if(k<1)requestAnimationFrame(step);})(t0);});},{threshold:.6});
     $$('[data-count]').forEach(function(el){co.observe(el);});
   }
 
