@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prachi Purohit · Professional portfolio, HR</title>
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="images/favicon-180.png">
 <meta name="description" content="Prachi Purohit, PGP in HR & Organisation Strategy at Masters' Union. Former ops analyst at Bank of New York Pershing, builder of Nope & Hope and Window Safar.">
 <meta property="og:title" content="Prachi Purohit · Professional portfolio, HR">
 <meta property="og:description" content="You’ve onboarded hundreds of people. I’d like to help design what they feel on day one.">
@@ -818,6 +821,19 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
 .score span{font:500 12px var(--mono);letter-spacing:.04em;color:#BFD3CE}
 .bignums{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start}
 .bignums small{font:500 11px var(--mono);color:var(--ink2)}
+.stall{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:center;margin-top:24px}
+@media (max-width:900px){.stall{grid-template-columns:1fr}}
+.stall-pics{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:10px;aspect-ratio:16/10}
+.stall-pics button{position:relative;padding:0;border:0;border-radius:14px;overflow:hidden;cursor:zoom-in;background:#ddd}
+.stall-pics img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.stall-pics button:hover img{transform:scale(1.04)}
+.st-main{grid-row:1/3}
+.stall-txt h3{font-size:clamp(26px,2.8vw,34px);margin:6px 0 10px}
+.stall-txt>p:not(.eyebrow){margin:0 0 16px;color:var(--ink2)}
+.stall-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stall-stats>div{padding:12px;border-radius:12px;background:var(--tealSoft);display:flex;flex-direction:column;gap:2px}
+.stall-stats b{font:600 clamp(20px,2.2vw,26px)/1.1 var(--serif);color:var(--teal2)}
+.stall-stats span{font-size:12.5px;color:var(--ink2)}
 </style>
 </head>
 <body>
@@ -955,8 +971,8 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
       <p class="lead">New city, new school, new rules. The grades stayed steady.</p>
     </div>
     <ol class="acad reveal">
-      <li style="--v:93.4"><span class="ac-yr">2019</span><div class="ac-card"><small>CLASS X · CBSE</small><b>93.4%</b><span class="ac-bar"><i></i></span><span class="ac-sch">DAV Public School</span><span class="ac-city">Pune</span></div></li>
-      <li style="--v:96.4"><span class="ac-yr">2021</span><div class="ac-card"><small>CLASS XII · CBSE · COMMERCE</small><b>96.4%</b><span class="ac-bar"><i></i></span><span class="ac-sch">Delhi Public School</span><span class="ac-note">Star Badge holder · top 10% of 400+ students</span><span class="ac-city">Navi Mumbai</span></div></li>
+      <li style="--v:93.4"><span class="ac-yr">2019</span><div class="ac-card"><small>CLASS X · CBSE</small><b>93.4%</b><span class="ac-bar"><i></i></span><span class="ac-sch">DAV Public School</span><span class="ac-note">Merit scholarship</span><span class="ac-city">Pune</span></div></li>
+      <li style="--v:96.4"><span class="ac-yr">2021</span><div class="ac-card"><small>CLASS XII · CBSE · COMMERCE</small><b>96.4%</b><span class="ac-bar"><i></i></span><span class="ac-sch">Delhi Public School</span><span class="ac-note">Star Badge holder among 300 students · merit scholarship</span><span class="ac-city">Navi Mumbai</span></div></li>
       <li style="--v:90"><span class="ac-yr">2021 – 2024</span><div class="ac-card"><small>BCOM (HONS), BANKING</small><b>9.0 <em>CGPA</em></b><span class="ac-bar"><i></i></span><span class="ac-sch">Symbiosis College of Arts &amp; Commerce</span><span class="ac-city">Pune</span></div></li>
       <li class="now" style="--v:35"><span class="ac-yr">2026 – present</span><div class="ac-card"><small>PGP · HR &amp; ORGANISATION STRATEGY</small><b>In progress</b><span class="ac-bar"><i></i></span><span class="ac-sch">Masters' Union</span><span class="ac-note">30% merit scholarship (Rajni Thethi Scholarship for Women), among 500+ students</span><span class="ac-city">Gurugram</span></div></li>
     </ol>
@@ -987,7 +1003,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
           </div>
           <ul class="bul">
             <li>Same-day SLA, even in peak season, by covering teammates' queues on top of mine</li>
-            <li>10 sensitive client accounts kept audit-ready every day, with weekly error reports to the US team</li>
+            <li>Every file audit-ready, with daily quality checks and weekly reports to the US team</li>
           </ul>
           <button type="button" class="btn flipbtn" aria-controls="flipBNY">Flip to the case ↻</button>
         </div>
@@ -1052,8 +1068,8 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
             <div><b data-count="3">3</b><span>months onboarding an intern from Vietnam</span></div>
           </div>
           <ul class="bul">
-            <li>Onboarded up to 5 new volunteers into their teams</li>
-            <li>Pitched AIESEC internships to 10+ companies</li>
+            <li>Screened candidates and set up interviews for final selection</li>
+            <li>Helped new volunteers settle into their teams faster</li>
           </ul>
           <button type="button" class="btn flipbtn" aria-controls="flipAIESEC">Flip to the case ↻</button>
         </div>
@@ -1157,7 +1173,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
         <dl class="kv">
           <dt>Idea</dt><dd>Virtual Indian train journeys: real window footage, live weather at every stop and region-matched film songs.</dd>
           <dt>Why</dt><dd>I wanted to see if a website could make people feel something, not just finish a task. Good workplaces do that too.</dd>
-          <dt>Hooks</dt><dd>Co-passengers on each route, a stamp book, a focus timer and Hindi mode, so people come back.</dd>
+          <dt>Next</dt><dd>Affiliate links and UPI tips are live. A ₹149 yearly pass is planned, with 4 more routes.</dd>
         </dl>
         <div class="bignums"><div class="bignum"><b data-count="9">9</b><span>train journeys live</span></div><div class="bignum"><b data-count="81">81</b><span>visitors in month one, ₹0 on marketing<br><small>Microsoft Clarity, 17 Oct – 15 Nov 2026</small></span></div></div>
         <a class="btn ghost" href="https://windowsafar.com" target="_blank" rel="noopener" style="align-self:flex-start">Ride windowsafar.com ↗</a>
@@ -1216,7 +1232,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
       <div class="race-side">
         <p class="eyebrow">Team venture · Jul – Aug 2026</p>
         <h3>Retroadda: zero to ₹2 lakh in two months</h3>
-        <p>Our team ran a live RC-car dropshipping store for Masters' Union's Outclass Dropshipping Challenge. My lane: <b style="color:#fff">order operations and the website, plus running our stall at the mela.</b> We sourced wholesale at Sadar Bazaar to protect margins.</p>
+        <p>Our team ran a live RC-car dropshipping store for Masters' Union's Outclass Dropshipping Challenge. My lane: <b style="color:#fff">running the store, and handling offline orders at the dropshipping mela, from order to bill.</b></p>
         <div class="album" id="album" aria-roledescription="photo album">
           <div class="album-stack" id="albumStack" title="Click to flip through the album"></div>
           <div class="album-nav"><button type="button" id="albumPrev" aria-label="Previous photo">‹</button><span id="albumCount">1 / 3</span><button type="button" id="albumNext" aria-label="Next photo">›</button></div>
@@ -1293,11 +1309,11 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
       </details>
       <details class="cf reveal" data-k="odc">
         <summary><span class="cf-tab">Masters' Union · ODC</span><span class="cf-round">Top 20 of 85</span><h4>goSTOPS · One Day Challenge</h4><p>Fill a youth-hostel chain's beds in the July–September lull, without discounting.</p><span class="cf-open">Open the file</span></summary>
-        <div class="cf-body"><p><b>Our solution · From a 92-Day Hole to a ₹1.79 Cr Engine.</b> Long stays for people who are free that season: UPSC aspirants on study stays first, then benched IT freshers.</p><p class="cf-meta">Five-person team · built in one day</p><button type="button" class="deck-btn" data-deck="gostops" data-n="18" data-pad="2" data-pdf="decks/gostops-92-day-hole.pdf" data-title="From a 92-Day Hole to a ₹1.79 Cr Engine · goSTOPS"><span class="thumb" style="background-image:url(decks/gostops/s-01.jpg)"></span>Flip through our deck <small>18 slides</small></button></div>
+        <div class="cf-body"><p><b>Our solution · From a 92-Day Hole to a ₹1.79 Cr Engine.</b> Long stays for people who are free that season: exam aspirants on study stays first, then freshers and creators.</p><p class="cf-meta">Five-person team · built in one day</p><button type="button" class="deck-btn" data-deck="gostops" data-n="18" data-pad="2" data-pdf="decks/gostops-92-day-hole.pdf" data-title="From a 92-Day Hole to a ₹1.79 Cr Engine · goSTOPS"><span class="thumb" style="background-image:url(decks/gostops/s-01.jpg)"></span>Flip through our deck <small>18 slides</small></button></div>
       </details>
       <details class="cf reveal" data-k="odc">
         <summary class="has-pic"><img class="cf-thumb" src="images/wow-momo-thumb.jpg" alt="Prachi's team presenting the Wow! Munchies pitch" loading="lazy"><span class="cf-tab">Masters' Union · ODC</span><span class="cf-round">Top 10 of 40</span><h4>Wow! Momo · One Day Challenge</h4><p>Pick the next FMCG category for Wow! Momo, and prove it can win there.</p><span class="cf-open">Open the file</span></summary>
-        <div class="cf-body"><p><b>Our solution · Wow! Munchies.</b> Baked, never fried, bold Asian street flavours for the 5 pm and late-night craving, riding on the brand 850+ stores already built. ₹20–30 packs, backed by a 50-person survey.</p><p class="cf-meta">Consumer Behaviour · built in one day</p><button type="button" class="deck-btn" data-deck="munchies" data-n="17" data-pad="2" data-pdf="decks/wow-munchies.pdf" data-title="Wow! Munchies · Wow! Momo ODC"><span class="thumb" style="background-image:url(decks/munchies/s-01.jpg)"></span>Flip through our deck <small>17 slides</small></button></div>
+        <div class="cf-body"><p><b>Our solution · Wow! Munchies.</b> Baked, never fried, bold Asian street flavours for the 5 pm and late-night craving, riding on the brand 850+ stores already built.</p><p class="cf-meta">Consumer Behaviour · built in one day</p><button type="button" class="deck-btn" data-deck="munchies" data-n="17" data-pad="2" data-pdf="decks/wow-munchies.pdf" data-title="Wow! Munchies · Wow! Momo ODC"><span class="thumb" style="background-image:url(decks/munchies/s-01.jpg)"></span>Flip through our deck <small>17 slides</small></button></div>
       </details>
       <details class="cf reveal" data-k="strat">
         <summary><span class="cf-tab">Unstop · Project Elevate</span><span class="cf-round">Submitted · solo</span><h4>Gud &amp; Ghee · The festival stall</h4><p>A family snack kitchen sells to strangers at a Lohri stall for the first time. How do they keep those buyers after the festival?</p><span class="cf-open">Open the file</span></summary>
@@ -1331,9 +1347,26 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
         <figure class="hf-fig" style="margin:0;display:flex;flex-direction:column;gap:8px"><button type="button" class="hf-pic" data-view="images/human-factor-event.jpg" data-title="THE HUMAN FACTOR · Masters' Union" style="border:0;padding:0;cursor:zoom-in"><img src="images/human-factor-event.jpg" alt="Prachi with the team at THE HUMAN FACTOR: The People and Culture Challenge, in front of the event check-in screen at Masters' Union" loading="lazy" width="1400" height="1050"></button><figcaption class="cf-meta">THE HUMAN FACTOR, at Masters’ Union</figcaption></figure>
       </div>
       <div class="impact">
-        <article class="im reveal"><button type="button" class="im-pic" data-view="images/hros-core-team.jpg" data-title="HROS Club · Meet the core team"><img src="images/hros-core-team.jpg" alt="Masters' Union HROS Club 'Meet the core team' post: Prachi Purohit, Core Member, Founding Batch" loading="lazy" style="object-position:50% 30%"></button><small>HROS CLUB · MASTERS' UNION</small><h4>Core team member, founding batch</h4><p>1 of 4 core members. I drafted the club's strategy note: its vision and roadmap.</p></article>
-        <article class="im reveal"><button type="button" class="im-pic" data-view="images/bny-volunteer-1.jpg|images/bny-volunteer-2.jpg" data-title="Bank of New York Pershing volunteering · SOFOSH, Pune"><img src="images/bny-volunteer-2-crop.jpg" alt="Prachi in a BNY Volunteer t-shirt outside SOFOSH, Pune" loading="lazy" style="object-position:50% 20%"><span class="im-count">2 photos</span></button><small>BANK OF NEW YORK PERSHING · CSR</small><h4>Volunteering at SOFOSH</h4><p>Got 20 colleagues to volunteer for a CSR drive with orphaned children at SOFOSH, Pune.</p></article>
-        <article class="im reveal"><button type="button" class="im-pic" data-view="images/seed-balls.jpg" data-title="200 seed balls · community sustainability drive"><img src="images/seed-balls.jpg" alt="Prachi holding seed balls at a community sustainability drive" loading="lazy"></button><small>COMMUNITY · MAY 2026</small><h4>200 seed balls</h4><p>For a community sustainability drive. Also helped at 2 blood-donation drives. <button type="button" class="cert-link" data-view="images/certs/seedball-volunteering.jpg" data-title="Volunteering certificate · seed ball making">See the certificate</button></p></article>
+        <article class="im reveal"><button type="button" class="im-pic" data-view="images/hros-core-team.jpg" data-title="HROS Club · Meet the core team"><img src="images/hros-core-team.jpg" alt="Masters' Union HROS Club 'Meet the core team' post: Prachi Purohit, Core Member, Founding Batch" loading="lazy" style="object-position:50% 30%"></button><small>HROS CLUB · MASTERS' UNION</small><h4>Core team member, founding batch</h4><p>Planning inter-college events and sponsorship outreach.</p></article>
+        <article class="im reveal"><button type="button" class="im-pic" data-view="images/bny-volunteer-1.jpg|images/bny-volunteer-2.jpg" data-title="Bank of New York Pershing volunteering · SOFOSH, Pune"><img src="images/bny-volunteer-2-crop.jpg" alt="Prachi in a BNY Volunteer t-shirt outside SOFOSH, Pune" loading="lazy" style="object-position:50% 20%"><span class="im-count">2 photos</span></button><small>BANK OF NEW YORK PERSHING · CSR</small><h4>Volunteering at SOFOSH</h4><p>Co-organised a CSR drive supporting childcare at SOFOSH, Pune.</p></article>
+        <article class="im reveal"><button type="button" class="im-pic" data-view="images/seed-balls.jpg" data-title="200 seed balls · community sustainability drive"><img src="images/seed-balls.jpg" alt="Prachi holding seed balls at a community sustainability drive" loading="lazy"></button><small>COMMUNITY · MAY 2026</small><h4>200 seed balls</h4><p>For a community sustainability drive. <button type="button" class="cert-link" data-view="images/certs/seedball-volunteering.jpg" data-title="Volunteering certificate · seed ball making">See the certificate</button></p></article>
+      </div>
+      <div class="card stall reveal">
+        <div class="stall-pics">
+          <button type="button" class="st-main" data-view="images/stall-setup.jpg|images/stall-counter.jpg|images/stall-prep.jpg|images/stall-poster.jpg|images/stall-menu.jpg" data-title="Saffron Foods · Symagine fest stall"><img src="images/stall-setup.jpg" style="object-position:50% 85%" alt="The Saffron Foods stall at Symagine: counter with menus, drinks and samosas, prep table behind" loading="lazy"><span class="im-count">5 photos</span></button>
+          <button type="button" class="st-side" data-view="images/stall-prep.jpg|images/stall-setup.jpg|images/stall-counter.jpg|images/stall-poster.jpg|images/stall-menu.jpg" data-title="Saffron Foods · chocolate strawberries"><img src="images/stall-prep.jpg" alt="Chocolate melting on an induction stove next to cups of cut strawberries" loading="lazy"></button>
+          <button type="button" class="st-side" data-view="images/stall-poster.jpg|images/stall-menu.jpg|images/stall-setup.jpg|images/stall-counter.jpg|images/stall-prep.jpg" data-title="Saffron Foods · poster and menu"><img src="images/stall-poster.jpg" style="object-position:50% 30%" alt="Saffron Foods poster: Join us at Symagine, 17–18 January 2025" loading="lazy"></button>
+        </div>
+        <div class="stall-txt">
+          <p class="eyebrow">Saffron Foods · Symagine fest · Jan 2025</p>
+          <h3>Two days, one food stall</h3>
+          <p>Samosas, patties, mocktails and chocolate-dipped strawberries. I handled pricing and sales.</p>
+          <div class="stall-stats">
+            <div><b>₹12–15K</b><span>revenue</span></div>
+            <div><b data-count="200" data-post="+">200+</b><span>customers</span></div>
+            <div><b data-count="2">2</b><span>days</span></div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -1556,7 +1589,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
   /* RACE */
   var path=$('#trackPath'),L=path.getTotalLength(),car=$('#car'),amt=$('#amt'),mon=$('#mon');
   path.style.strokeDasharray=L;path.style.strokeDashoffset=L;
-  var CP=[[0,'Green flag · July 2026'],[.3,'Sourcing at Sadar Bazaar'],[.55,'Orders + website: my lane'],[.8,'The dropshipping mela'],[1,'Chequered flag · ~₹2 lakh']];
+  var CP=[[0,'Green flag · July 2026'],[.3,'My lane: store operations'],[.55,'Keeping the website running'],[.8,'The dropshipping mela'],[1,'Chequered flag · ~₹2 lakh']];
   var flags=$('#flags'),cps=$('#cps'),NS='http://www.w3.org/2000/svg';
   CP.forEach(function(c,i){var p=path.getPointAtLength(Math.min(L-0.01,c[0]*L));var g=document.createElementNS(NS,'g');g.setAttribute('transform','translate('+p.x+','+p.y+')');
     g.innerHTML='<circle r="9" fill="#1C2725" stroke="#56706A" stroke-width="3" class="fl"/>';flags.appendChild(g);c.el=g.querySelector('circle');
