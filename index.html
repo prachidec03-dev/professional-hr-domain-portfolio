@@ -834,6 +834,9 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
 .stall-stats>div{padding:12px;border-radius:12px;background:var(--tealSoft);display:flex;flex-direction:column;gap:2px}
 .stall-stats b{font:600 clamp(20px,2.2vw,26px)/1.1 var(--serif);color:var(--teal2)}
 .stall-stats span{font-size:12.5px;color:var(--ink2)}
+a.chip{text-decoration:none;color:inherit;cursor:pointer;transition:transform .2s,background .2s,border-color .2s}
+a.chip:hover{transform:translateY(-2px);border-color:var(--coral)}
+a.chip:after{content:" ↘";opacity:.5;font-size:.85em}
 </style>
 </head>
 <body>
@@ -913,7 +916,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
       <p class="eyebrow">Welcome · a candidate file, opened on your desk</p>
       <h1><span class="sr">You’ve onboarded hundreds of people. I’d like to help design what they feel on day one, fill in during week one, and stay for in year three.</span><span aria-hidden="true">You’ve onboarded hundreds of people. <em>I’d like to help design what they <span class="type" id="typeTxt">feel on day one.</span><span class="caret"></span></em></span></h1>
       <p class="positioning">1.5 years in banking ops. Now studying HR. Same eye for detail, pointed at people.</p>
-      <div class="proof" aria-label="Proof points"><span class="chip">12,000+ IRS forms</span><span class="chip">&lt;4% error rate</span><span class="chip">2 live products</span><span class="chip">9.0 CGPA</span></div>
+      <div class="proof" aria-label="Proof points, tap to jump"><a class="chip" href="#belong">12,000+ IRS forms</a><a class="chip" href="#hire">5 recruitment drives</a><a class="chip" href="#race">₹2L Retroadda sales</a><a class="chip" href="#babysure">2nd · Startup Weekend</a><a class="chip" href="#attract">2 live products</a><a class="chip" href="#acad">9.0 CGPA</a></div>
       <div class="plans" role="radiogroup" aria-label="Choose your visit">
         <button class="plan" type="button" role="radio" aria-checked="true" data-plan="quick"><small>2 MINUTES</small><b>Quick tour</b></button>
         <button class="plan" type="button" role="radio" aria-checked="false" data-plan="full"><small>10 MINUTES</small><b>The full story</b></button>
@@ -967,8 +970,8 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
   <div class="wrap">
     <div class="sec-head reveal">
       <span class="stage-tag coral"><b>01</b>ACADEMICS</span>
-      <h2 class="sec">Four schools, three cities, one steady record</h2>
-      <p class="lead">New city, new school, new rules. The grades stayed steady.</p>
+      <h2 class="sec">Many cities, one steady record</h2>
+      <p class="lead">My family moved a lot. New city, new school, new rules, and the grades stayed steady. It also made me good at one thing: settling in fast, and spotting who makes newcomers feel at home.</p>
     </div>
     <ol class="acad reveal">
       <li style="--v:93.4"><span class="ac-yr">2019</span><div class="ac-card"><small>CLASS X · CBSE</small><b>93.4%</b><span class="ac-bar"><i></i></span><span class="ac-sch">DAV Public School</span><span class="ac-note">Merit scholarship</span><span class="ac-city">Pune</span></div></li>
@@ -1085,7 +1088,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
         </div>
       </div>
     </div>
-    <div class="intern reveal">
+    <div class="intern reveal" id="minh">
       <button type="button" class="intern-pic" data-view="images/aiesec/minh-pune-airport.jpg" data-title="Picking up Minh at Pune airport"><img src="images/aiesec/minh-pune-airport.jpg" alt="Prachi with Minh, an AIESEC intern from Vietnam, at Pune airport" loading="lazy" width="720" height="1280"></button>
       <div class="intern-txt">
         <p class="eyebrow">Onboarding, start to finish · AIESEC Pune</p>
@@ -1287,7 +1290,7 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
       </div>
     </article>
 
-    <article class="cf win reveal" data-k="strat">
+    <article class="cf win reveal" data-k="strat" id="babysure">
       <figure class="win-pic"><img src="images/startup-weekend-babysure.jpg" alt="Team Baby Sure on stage at Masters' Union Startup Weekend with the 2nd-place cheque" loading="lazy" width="1080" height="809" data-view="images/startup-weekend-babysure.jpg" data-title="Startup Weekend · 2nd place"></figure>
       <div class="win-txt">
         <span class="cf-stamp">2ND PLACE</span>

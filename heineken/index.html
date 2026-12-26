@@ -82,7 +82,11 @@ section{padding:84px 0}
 .cap b,.cap span{position:relative;z-index:1}
 .cap b{font:700 clamp(22px,2.6vw,30px)/1 var(--serif);color:var(--green3)}
 .cap span{font:600 10.5px/1.3 var(--mono);color:var(--green2);max-width:74%;margin-top:4px}
-.cap:hover{transform:rotate(-14deg) scale(1.05)}
+.cap{text-decoration:none;cursor:pointer}
+.cap:hover,.cap:focus-visible{transform:rotate(-14deg) scale(1.06)}
+.cap .go{position:absolute;z-index:2;bottom:12%;font:600 10px var(--mono);color:var(--green3);opacity:0;transition:opacity .25s}
+.cap:hover .go,.cap:focus-visible .go{opacity:.9}
+.caps-note{position:relative;margin:14px 0 0;text-align:center;font:600 20px var(--hand);color:var(--gold)}
 
 /* article */
 .art{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);border-radius:22px;overflow:hidden;box-shadow:var(--shadow);background:var(--paper)}
@@ -204,13 +208,45 @@ sup a:hover{opacity:1;text-decoration:underline}
 .sources ol{margin:0;padding-left:22px;color:var(--ink2);font-size:14px;line-height:1.7}
 .sources li:target{background:#FFF1C9;border-radius:6px}
 .src-note{display:inline-block;margin:14px 0 0;font:500 14px/1.4 var(--sans);color:#fff;background:var(--green);padding:8px 12px;border-radius:8px}
+.xp{background:var(--green2);color:#fff}
+.xp h2{color:#fff}.xp .lead{color:#CFE3D6}.xp .eyebrow{color:var(--gold)}
+.ws{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:center;margin-top:30px}
+@media (max-width:860px){.ws{grid-template-columns:1fr}}
+.ws-pic{position:relative;display:block;border-radius:18px;overflow:hidden;box-shadow:0 26px 50px -24px rgba(0,0,0,.7);transform:rotate(-1.5deg);transition:transform .4s}
+.ws-pic:hover{transform:rotate(0) scale(1.02)}
+.ws-pic img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.ws-pic span{position:absolute;left:12px;bottom:12px;padding:6px 10px;border-radius:999px;background:var(--red);color:#fff;font:600 12px var(--mono)}
+.ws-txt h3{font-size:clamp(24px,2.8vw,32px);margin:8px 0 10px}
+.ws-txt>p:not(.eyebrow){color:#DCEBE1;margin:0 0 16px}
+.ws-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ws-stats div{padding:12px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14)}
+.ws-stats b{display:block;font:700 28px/1 var(--serif);color:var(--gold)}
+.ws-stats span{font-size:12.5px;color:#CFE3D6}
+.trip{margin-top:46px;padding:28px;border-radius:22px;background:var(--cream);color:var(--ink)}
+.trip-head h3{font-size:clamp(22px,2.6vw,30px);margin:0 0 6px}
+.trip-head p{margin:0;color:var(--ink2)}
+.track{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:26px 0 18px;padding-top:30px}
+.track:before{content:"";position:absolute;left:12%;right:12%;top:40px;height:4px;background:repeating-linear-gradient(90deg,var(--green) 0 14px,transparent 14px 22px);border-radius:2px}
+.track button{position:relative;display:flex;flex-direction:column;align-items:center;gap:2px;padding:0 4px 8px;background:none;border:0;cursor:pointer;color:var(--ink)}
+.track i{width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid var(--green);margin-bottom:8px;transition:all .3s;z-index:1}
+.track button[aria-selected="true"] i{background:var(--red);border-color:var(--red);transform:scale(1.25)}
+.track b{font:600 17px var(--serif)}
+.track span{font-size:12.5px;color:var(--muted);text-align:center}
+.train{position:absolute;top:0;left:12.5%;font-size:26px;transform:translateX(-50%);transition:left .8s cubic-bezier(.2,.8,.2,1)}
+.stop{display:none;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.stop.on{display:grid;animation:pop .45s ease}
+@media (max-width:760px){.stop{grid-template-columns:1fr}.track b{font-size:14px}.track span{display:none}}
+.stop>div{padding:18px;border-radius:14px;background:#fff;border:1px solid var(--line)}
+.stop small{font:700 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--red)}
+.stop p{margin:6px 0 0;font-size:16px}
+.stop .proofbox{background:var(--mint);border-color:#C8E3D1}
 </style>
 </head>
 <body>
 <header class="top" id="top">
   <div class="wrap">
     <b><i></i>Prachi Purohit</b>
-    <nav><a href="#article">My Heineken article</a><a href="#brew">My story</a><a href="#why">Why UBL</a><a href="#plan">First 90 days</a><a href="#road">On the road</a></nav>
+    <nav><a href="#article">My Heineken article</a><a href="#brew">My story</a><a href="#experiences">Experiences</a><a href="#why">Why UBL</a><a href="#plan">First 90 days</a><a href="#road">On the road</a></nav>
     <a class="btn" href="../resume.pdf?v=19" target="_blank" rel="noopener">CV ↗</a>
   </div>
 </header>
@@ -236,13 +272,14 @@ sup a:hover{opacity:1;text-decoration:underline}
         <span class="hint">tap a photo ↑</span>
       </div>
     </div>
-    <div class="caps reveal" aria-label="Key numbers">
-      <div class="cap"><b data-count="12000" data-post="+">12,000+</b><span>tax forms at &lt;4% error</span></div>
-      <div class="cap"><b data-count="5">5</b><span>recruitment drives</span></div>
-      <div class="cap"><b data-count="3">3</b><span>months onboarding an intern</span></div>
-      <div class="cap"><b>₹2L+</b><span>sales at Retroadda</span></div>
-      <div class="cap"><b>2nd</b><span>Startup Weekend</span></div>
+    <div class="caps reveal" aria-label="Key numbers. Tap a cap to see the work behind it.">
+      <a class="cap" href="../#belong" target="_blank" rel="noopener" title="See my Bank of New York Pershing work"><b data-count="12000" data-post="+">12,000+</b><span>tax forms at &lt;4% error</span><i class="go">see it ↗</i></a>
+      <a class="cap" href="../#hire" target="_blank" rel="noopener" title="See my AIESEC work"><b data-count="5">5</b><span>recruitment drives</span><i class="go">see it ↗</i></a>
+      <a class="cap" href="../#minh" target="_blank" rel="noopener" title="See how I onboarded Minh"><b data-count="3">3</b><span>months onboarding an intern</span><i class="go">see it ↗</i></a>
+      <a class="cap" href="../#race" target="_blank" rel="noopener" title="See Retroadda"><b>₹2L+</b><span>sales at Retroadda</span><i class="go">see it ↗</i></a>
+      <a class="cap" href="../#babysure" target="_blank" rel="noopener" title="See Baby Sure"><b>2nd</b><span>Startup Weekend</span><i class="go">see it ↗</i></a>
     </div>
+    <p class="caps-note">Tap a bottle cap to see the work behind it ↑</p>
   </div>
 </section>
 
@@ -296,8 +333,8 @@ sup a:hover{opacity:1;text-decoration:underline}
       </div>
       <div class="steps">
         <article class="step" data-s="0">
-          <div><span class="tag"><i>01</i>Malt · the base</span><h3>Strong basics, steady grades</h3><p>Four schools, three cities. The grades stayed steady through all of it.</p>
-            <ul><li><b>96.4%</b> Class XII · Star Badge among 300</li><li><b>9</b> CGPA · BCom (Hons) Banking</li><li><b>30%</b> merit scholarship · MU PGP in HR</li></ul></div>
+          <div><span class="tag"><i>01</i>Malt · the base</span><h3>Many cities, steady grades</h3><p>My family moved a lot. New city, new school, new rules, same steady grades. Moving taught me to settle in fast, and to spot who makes newcomers feel at home.</p>
+            <ul><li><b>93.4%</b> Class X · merit scholarship</li><li><b>96.4%</b> Class XII · Star Badge among 300</li><li><b>9</b> CGPA · BCom (Hons) Banking</li><li><b>30%</b> merit scholarship · MU PGP in HR</li></ul></div>
           <button class="pic" data-lb="../images/prachi-mu-crop.jpg" data-cap="Masters' Union, Gurugram"><img src="../images/prachi-mu-crop.jpg" alt="Prachi at Masters' Union, Gurugram" loading="lazy"></button>
         </article>
         <article class="step" data-s="1">
@@ -323,6 +360,39 @@ sup a:hover{opacity:1;text-decoration:underline}
             <ul><li>Hiring &amp; interview coordination</li><li>Onboarding</li><li>Documentation &amp; data care</li><li>MS Excel</li></ul></div>
           <button class="pic" data-lb="../images/letter-wall.jpg" data-cap="Letters to Future Self wall, Masters' Union"><img src="../images/letter-wall.jpg" alt="Letters to Future Self wall at Masters' Union" loading="lazy"></button>
         </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experiences" class="xp">
+  <div class="wrap">
+    <p class="eyebrow">What I love doing</p>
+    <h2>I'm obsessed with building experiences for people</h2>
+    <p class="lead">Window Safar started as a fun idea: a train ride you take from your laptop. It turned into how I think about any change. A journey with clear stops, so nobody feels lost.</p>
+    <div class="ws reveal">
+      <a class="ws-pic" href="https://windowsafar.com/" target="_blank" rel="noopener"><img src="../images/ws-01-home.jpg" alt="Window Safar home page" loading="lazy"><span>windowsafar.com ↗</span></a>
+      <div class="ws-txt">
+        <p class="eyebrow">Window Safar · built by me</p>
+        <h3>Virtual Indian train journeys</h3>
+        <p>Real window footage, live weather at every stop and region-matched songs. I designed every route stop by stop, so the ride feels real.</p>
+        <div class="ws-stats"><div><b data-count="9">9</b><span>journeys live</span></div><div><b data-count="81">81</b><span>visitors in month one</span></div><div><b>₹0</b><span>on marketing</span></div></div>
+      </div>
+    </div>
+    <div class="trip reveal">
+      <div class="trip-head"><h3>How I'd run a transition: like a train journey</h3><p>HEINEKEN hires transition managers for its business services hubs, the people who move work from one team to another.<sup><a href="#src-8">8</a></sup> Here's how I'd think about it. Tap a station.</p></div>
+      <div class="track" role="tablist">
+        <button role="tab" aria-selected="true" data-t="0"><i></i><b>Departure</b><span>Plan the move</span></button>
+        <button role="tab" aria-selected="false" data-t="1"><i></i><b>On board</b><span>Learn side by side</span></button>
+        <button role="tab" aria-selected="false" data-t="2"><i></i><b>Arrival</b><span>Go live</span></button>
+        <button role="tab" aria-selected="false" data-t="3"><i></i><b>Settle in</b><span>Keep the taste</span></button>
+        <span class="train" id="train" aria-hidden="true">🚆</span>
+      </div>
+      <div class="stops">
+        <div class="stop on"><div><small>What I'd do</small><p>Map every task, every owner and every handover before anything moves. No surprises on day one.</p></div><div class="proofbox"><small>Where I've done it</small><p>Window Safar: I planned each route stop by stop before it went live.</p></div></div>
+        <div class="stop"><div><small>What I'd do</small><p>Let the new team learn next to the old one, and write down the knowledge nobody ever wrote down.</p></div><div class="proofbox"><small>Where I've done it</small><p>At Bank of New York Pershing I learnt a Chennai team's work while sitting in Pune.</p></div></div>
+        <div class="stop"><div><small>What I'd do</small><p>Hand over with a clear checklist and a real person to call. People first, then process.</p></div><div class="proofbox"><small>Where I've done it</small><p>Minh's day one at AIESEC started with me at Pune airport, not with an email.</p></div></div>
+        <div class="stop"><div><small>What I'd do</small><p>Watch errors and timelines closely in the first weeks, and fix fast, so the work tastes the same as before.</p></div><div class="proofbox"><small>Where I've done it</small><p>12,000+ forms at under 4% error, with same-day SLA, even in peak season.</p></div></div>
       </div>
     </div>
   </div>
@@ -377,7 +447,7 @@ sup a:hover{opacity:1;text-decoration:underline}
 <section id="road">
   <div class="wrap">
     <div class="road-head">
-      <div><p class="eyebrow">On the road</p><h2>Four schools, three cities. Happy to travel.</h2><p class="lead">New city? I'm in. First stop is always the local food. With 19 breweries across India,<sup><a href="#src-6">6</a></sup> I'd happily visit every one.</p></div>
+      <div><p class="eyebrow">On the road</p><h2>Grew up across cities. Happy to travel.</h2><p class="lead">Moving is normal for me. New city? I'm in. First stop is always the local food. With 19 breweries across India,<sup><a href="#src-6">6</a></sup> I'd happily visit every one.</p></div>
       <div class="road-ctl"><button type="button" id="prev" aria-label="Scroll back">←</button><button type="button" id="next" aria-label="Scroll forward">→</button></div>
     </div>
     <div class="road" id="roadStrip">
@@ -427,6 +497,7 @@ sup a:hover{opacity:1;text-decoration:underline}
       <li id="src-5">HEINEKEN, "HEINEKEN strengthens global capability footprint with official opening of Business Services Centre in India", 29 Apr 2026 · <a href="https://live.euronext.com/en/products/equities/company-news/2026-04-29-heineken-strengthens-global-capability-footprint-official" target="_blank" rel="noopener">Euronext</a></li>
       <li id="src-6">HEINEKEN Careers, United Breweries Limited page (3,000 employees, 19 owned breweries) · <a href="https://careers.theheinekencompany.com/United-Breweries-Limited" target="_blank" rel="noopener">careers.theheinekencompany.com</a></li>
       <li id="src-7">Heineken N.V. company history (the A-yeast, 1886) · <a href="https://company-histories.com/Heineken-NV-Company-History.html" target="_blank" rel="noopener">company-histories.com</a></li>
+      <li id="src-8">HEINEKEN Global Shared Services, Transition Manager job posting, Kraków · <a href="https://www.careersinpoland.com/job/512380,transition-manager-krakow" target="_blank" rel="noopener">careersinpoland.com</a></li>
     </ol>
     <p class="src-note">Everything else on this page is from my own work and CV.</p>
   </div>
@@ -461,6 +532,8 @@ sup a:hover{opacity:1;text-decoration:underline}
   var road=$('#roadStrip');$('#prev').onclick=function(){road.scrollBy({left:-500,behavior:'smooth'})};$('#next').onclick=function(){road.scrollBy({left:500,behavior:'smooth'})};
   $$('[data-lb]').forEach(function(el){if(el.tagName==='FIGURE')return;el.addEventListener('click',function(){openLb(el.dataset.lb,el.dataset.cap)})});
   $('#lbX').onclick=closeLb;lb.addEventListener('click',function(e){if(e.target===lb)closeLb()});addEventListener('keydown',function(e){if(e.key==='Escape')closeLb()});
+  var tb=$$('.track button'),stops=$$('.stop'),train=$('#train');
+  tb.forEach(function(b,i){b.addEventListener('click',function(){tb.forEach(function(x,k){x.setAttribute('aria-selected',k===i)});stops.forEach(function(x,k){x.classList.toggle('on',k===i)});train.style.left=(12.5+25*i)+'%';});});
 })();
 </script>
 </body>
