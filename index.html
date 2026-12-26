@@ -1508,16 +1508,16 @@ a.chip:after{content:" ↘";opacity:.5;font-size:.85em}
     <div class="contact-list">
       <a href="mailto:prachi.purohit2027@mastersunion.org?subject=15-minute%201%3A1%20from%20your%20portfolio"><span><small>EMAIL · BOOK 15 MINUTES</small>prachi.purohit2027@mastersunion.org</span><button type="button" class="copybtn" id="copyEmail">Copy</button></a>
       <a href="https://www.linkedin.com/in/prachi-purohit-/" target="_blank" rel="noopener"><span><small>LINKEDIN</small>in/prachi-purohit-</span><span aria-hidden="true">↗</span></a>
-      <a href="resume.pdf?v=19" data-print><span><small>RESUME · HR CV</small>Open the drawer: the one-page version, ready for your shortlist</span><span aria-hidden="true">↗</span></a>
+      <a href="resume.pdf?v=20" data-print><span><small>RESUME · HR CV</small>Open the drawer: the one-page version, ready for your shortlist</span><span aria-hidden="true">↗</span></a>
     </div>
   </div>
 </section>
 <footer><div class="wrap">© 2026 Prachi Purohit · Designed by me, built with AI tools · Every number on this page is mine to explain in an interview.</div></footer>
 
 <dialog id="printer" aria-label="Printing Prachi's CV"><div class="pr" id="pr">
-  <div class="pr-paper"><img src="images/cv-page.jpg?v=19" alt="Prachi Purohit's one-page HR CV" width="910" height="1287"></div>
+  <div class="pr-paper"><img src="images/cv-page.jpg?v=20" alt="Prachi Purohit's one-page HR CV" width="910" height="1287"></div>
   <div class="pr-top"><span class="pr-plate">HR CV · LATEST VERSION</span><span class="led" aria-hidden="true"></span></div>
-  <div class="pr-acts"><button type="button" class="dl" id="prFull">See full size</button><a class="op" href="resume.pdf?v=19" target="_blank" rel="noopener">PDF ↗</a><a class="op" href="resume.docx?v=19" download="Prachi_Purohit_HR_CV.docx">Word (.docx) ↓</a><button type="button" class="cl" id="prClose">Close</button></div>
+  <div class="pr-acts"><button type="button" class="dl" id="prFull">See full size</button><a class="op" href="resume.pdf?v=20" target="_blank" rel="noopener">PDF ↗</a><a class="op" href="resume.docx?v=20" download="Prachi_Purohit_HR_CV.docx">Word (.docx) ↓</a><button type="button" class="cl" id="prClose">Close</button></div>
   <p class="pr-note" id="prNote">Printing…</p>
 </div></dialog>
 <script>
@@ -1547,19 +1547,19 @@ a.chip:after{content:" ↘";opacity:.5;font-size:.85em}
 
   /* printer */
   var prD=$('#printer'),pr=$('#pr'),prT=[];
-  function printCV(e){if(e)e.preventDefault();if(!prD.showModal){window.open('resume.pdf?v=19','_blank');return;}prT.forEach(clearTimeout);pr.className='pr';$('#prNote').textContent='Pulling it out of the drawer…';prD.showModal();
+  function printCV(e){if(e)e.preventDefault();if(!prD.showModal){window.open('resume.pdf?v=20','_blank');return;}prT.forEach(clearTimeout);pr.className='pr';$('#prNote').textContent='Pulling it out of the drawer…';prD.showModal();
     prT.push(setTimeout(function(){pr.classList.add('printing');},350));
     prT.push(setTimeout(function(){pr.classList.add('done');$('#prNote').textContent='Here it is: one page. Open it full size, as a PDF, or in Word.';},reduce?400:3100));}
   $$('[data-print]').forEach(function(b){b.addEventListener('click',printCV);});
   $('#prClose').addEventListener('click',function(){prD.close();});
-  $('#prFull').addEventListener('click',function(){prD.close();if(window.__openV)window.__openV({srcs:['images/cv-full.jpg?v=19'],title:'Prachi Purohit · HR CV',pdf:'resume.pdf?v=19',docx:'resume.docx?v=19',doc:true});});
+  $('#prFull').addEventListener('click',function(){prD.close();if(window.__openV)window.__openV({srcs:['images/cv-full.jpg?v=20'],title:'Prachi Purohit · HR CV',pdf:'resume.pdf?v=20',docx:'resume.docx?v=20',doc:true});});
   prD.addEventListener('click',function(e){if(e.target===prD)prD.close();});
 
   /* plans */
   var plans={
     quick:{title:'Quick tour',cta:'Start the quick tour →',href:'#why',steps:[['0:00','Why HR, and my letter to my future self'],['0:20','Experience: flip the Bank of New York Pershing and AIESEC cards'],['0:50','Products: play one round of Spot the Scam'],['1:20','Cases: race Retroadda to ₹2 lakh and open the MDI file'],['1:50','Book a 15-minute 1:1']]},
     full:{title:'The full story',cta:'Start the full story →',href:'#why',steps:[['01','Background: why HR, my letter, my academics'],['02','Experience: Bank of New York Pershing, my article and AIESEC'],['03','Products: Nope & Hope and Window Safar'],['04','Cases & wins: Retroadda, case files, certificates, impact'],['05','Beyond work: postcards, food and my working manual']]},
-    cv:{title:'Just the CV',cta:'Bring out my CV →',href:'resume.pdf?v=19',steps:[['Now','The latest one-page HR CV, ready for your shortlist'],['Later','Come back for the stories behind the bullet points']]}
+    cv:{title:'Just the CV',cta:'Bring out my CV →',href:'resume.pdf?v=20',steps:[['Now','The latest one-page HR CV, ready for your shortlist'],['Later','Come back for the stories behind the bullet points']]}
   };
   var cur='quick';
   function renderPlan(k){cur=k;$$('.plan').forEach(function(b){b.setAttribute('aria-checked',b.dataset.plan===k?'true':'false');});var p=plans[k];
