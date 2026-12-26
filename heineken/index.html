@@ -196,6 +196,14 @@ footer{padding:22px 0;text-align:center;font-size:13px;color:var(--muted)}
 .lb p{position:absolute;left:0;right:0;bottom:22px;text-align:center;color:#fff;font:600 22px var(--hand);margin:0}
 .lb button{position:absolute;top:18px;right:18px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:20px;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.bubbles{display:none}*{animation:none!important;transition:none!important}}
+sup{font-size:.55em;line-height:0;vertical-align:super;margin-left:1px}
+sup a{color:inherit;opacity:.75;text-decoration:none;font-family:var(--mono);font-weight:700}
+sup a:hover{opacity:1;text-decoration:underline}
+.sources{padding:56px 0;background:var(--paper);border-top:1px solid var(--line)}
+.sources h3{font-size:24px;margin:6px 0 14px}
+.sources ol{margin:0;padding-left:22px;color:var(--ink2);font-size:14px;line-height:1.7}
+.sources li:target{background:#FFF1C9;border-radius:6px}
+.src-note{margin:14px 0 0;font-size:13px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -240,9 +248,9 @@ footer{padding:22px 0;text-align:center;font-size:13px;color:var(--muted)}
 
 <section id="article">
   <div class="wrap">
-    <p class="eyebrow">Start here</p>
-    <h2>I already wrote about HEINEKEN</h2>
-    <p class="lead" style="margin-bottom:26px">Last month I wrote about HEINEKEN moving roles into its business services hubs, including the new one in Hyderabad. My take: your brewers solved this problem 140 years ago, with yeast.</p>
+    <p class="eyebrow">My article</p>
+    <h2>My take: what's worked best at HEINEKEN</h2>
+    <p class="lead" style="margin-bottom:26px">Last month I wrote about HEINEKEN moving roles into its business services hubs, including the new one in Hyderabad. My take: your brewers solved this problem 140 years ago, with yeast.<sup><a href="#src-7">7</a></sup> Move the work, keep what made it work.</p>
     <div class="art reveal">
       <div class="art-l">
         <p class="eyebrow">Notes on People &amp; Work · Part 2</p>
@@ -251,11 +259,11 @@ footer{padding:22px 0;text-align:center;font-size:13px;color:var(--muted)}
         <a class="btn" href="../article-2.html">Read my article →</a>
       </div>
       <div class="art-r">
-        <div class="stat"><b>3,000</b><span>roles moving into HEINEKEN Business Services</span></div>
-        <div class="stat"><b>~1,600</b><span>jobs planned at HBS India, Hyderabad</span></div>
-        <div class="stat"><b>Apr 2026</b><span>HBS India opens, first hub in Asia-Pacific</span></div>
-        <div class="stat"><b>2030</b><span>EverGreen strategy horizon</span></div>
-        <small>As cited in my article: Heineken, Bloomberg, Just Drinks, Telangana Today.</small>
+        <div class="stat"><b>3,000<sup><a href="#src-2">2</a>,<a href="#src-3">3</a></sup></b><span>roles moving into HEINEKEN Business Services</span></div>
+        <div class="stat"><b>~1,600<sup><a href="#src-4">4</a></sup></b><span>jobs planned at HBS India, Hyderabad</span></div>
+        <div class="stat"><b>Apr 2026<sup><a href="#src-5">5</a></sup></b><span>HBS India opens, first hub in Asia-Pacific</span></div>
+        <div class="stat"><b>2030<sup><a href="#src-1">1</a></sup></b><span>EverGreen strategy horizon</span></div>
+        <small>Numbers picked from HEINEKEN's own releases and news reports. Sources listed at the bottom of the page.</small>
       </div>
     </div>
   </div>
@@ -327,7 +335,7 @@ footer{padding:22px 0;text-align:center;font-size:13px;color:var(--muted)}
     <div class="why">
       <button class="flip reveal" aria-pressed="false"><div class="in">
         <div class="face front"><span class="n">01</span><h3>A big team spread across India</h3><small>tap to flip ↻</small></div>
-        <div class="face back"><p>UBL has around 3,000 people and 19 breweries. Making that many sites feel like one company is a real HR job, and it's the one I want.</p><small>Source: HEINEKEN careers page, United Breweries</small></div>
+        <div class="face back"><p>UBL has around 3,000 people and 19 breweries.<sup><a href="#src-6">6</a></sup> Making that many sites feel like one company is a real HR job, and it's the one I want.</p><small>Picked from HEINEKEN's careers site · source 6</small></div>
       </div></button>
       <button class="flip reveal" aria-pressed="false"><div class="in">
         <div class="face front"><span class="n">02</span><h3>I've been the remote teammate</h3><small>tap to flip ↻</small></div>
@@ -369,7 +377,7 @@ footer{padding:22px 0;text-align:center;font-size:13px;color:var(--muted)}
 <section id="road">
   <div class="wrap">
     <div class="road-head">
-      <div><p class="eyebrow">On the road</p><h2>Four schools, three cities. Happy to travel.</h2><p class="lead">New city? I'm in. First stop is always the local food. With 19 breweries across India, I'd happily visit every one.</p></div>
+      <div><p class="eyebrow">On the road</p><h2>Four schools, three cities. Happy to travel.</h2><p class="lead">New city? I'm in. First stop is always the local food. With 19 breweries across India,<sup><a href="#src-6">6</a></sup> I'd happily visit every one.</p></div>
       <div class="road-ctl"><button type="button" id="prev" aria-label="Scroll back">←</button><button type="button" id="next" aria-label="Scroll forward">→</button></div>
     </div>
     <div class="road" id="roadStrip">
@@ -400,6 +408,22 @@ footer{padding:22px 0;text-align:center;font-size:13px;color:var(--muted)}
       <a class="btn ghost" href="../resume.pdf?v=19" target="_blank" rel="noopener">CV ↗</a>
       <a class="btn ghost" href="../">Full portfolio →</a>
     </div>
+  </div>
+</section>
+<section class="sources" id="sources">
+  <div class="wrap">
+    <p class="eyebrow">Sources</p>
+    <h3>Where the HEINEKEN and UBL numbers come from</h3>
+    <ol>
+      <li id="src-1">HEINEKEN, "The Future of Beer is (Ever)Green", EverGreen 2030 strategy release, 23 Oct 2025 · <a href="https://www.globenewswire.com/news-release/2025/10/23/3171653/0/en/The-Future-of-Beer-is-Ever-Green.html" target="_blank" rel="noopener">GlobeNewswire</a></li>
+      <li id="src-2">Bloomberg, "Heineken cuts 7% of staff as beer slump weighs on brewer", 11 Feb 2026 · <a href="https://www.bloomberg.com/news/articles/2026-02-11/heineken-s-sales-give-early-sign-beer-slump-may-be-easing" target="_blank" rel="noopener">bloomberg.com</a></li>
+      <li id="src-3">Just Drinks, Heineken job cuts and HBS expansion, Feb 2026 · <a href="https://www.just-drinks.com/?p=231748" target="_blank" rel="noopener">just-drinks.com</a></li>
+      <li id="src-4">Telangana Today, Heineken opens Global Capability Centre in Hyderabad, Apr 2026 · <a href="https://telanganatoday.com/heineken-opens-global-capability-centre-in-hyderabad" target="_blank" rel="noopener">telanganatoday.com</a></li>
+      <li id="src-5">HEINEKEN, "HEINEKEN strengthens global capability footprint with official opening of Business Services Centre in India", 29 Apr 2026 · <a href="https://live.euronext.com/en/products/equities/company-news/2026-04-29-heineken-strengthens-global-capability-footprint-official" target="_blank" rel="noopener">Euronext</a></li>
+      <li id="src-6">HEINEKEN Careers, United Breweries Limited page (3,000 employees, 19 owned breweries) · <a href="https://careers.theheinekencompany.com/United-Breweries-Limited" target="_blank" rel="noopener">careers.theheinekencompany.com</a></li>
+      <li id="src-7">Heineken N.V. company history (the A-yeast, 1886) · <a href="https://company-histories.com/Heineken-NV-Company-History.html" target="_blank" rel="noopener">company-histories.com</a></li>
+    </ol>
+    <p class="src-note">Everything else on this page is from my own work and CV.</p>
   </div>
 </section>
 </main>
