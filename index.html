@@ -26,7 +26,7 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:var(--teal)} a:hover{color:var(--teal2)}
 :focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
@@ -411,9 +411,13 @@ section.block{padding:100px 0 20px;scroll-margin-top:140px}
 /* EXIT */
 .exit{margin:110px 0 0;padding:76px 0 90px;background:var(--teal);color:#F3F5F1;position:relative;overflow:hidden}
 .exit:before{content:"";position:absolute;left:-120px;bottom:-200px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(229,96,62,.35),transparent 65%)}
-.exit .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:center;position:relative}
-@media (max-width:900px){.exit .wrap{grid-template-columns:1fr}}
-.exit-pol{max-width:200px;transform:rotate(4deg);margin-bottom:6px}
+.exit .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);gap:48px;align-items:center;position:relative}
+@media (max-width:900px){.exit .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact-list span{min-width:0;overflow-wrap:anywhere}
+.exit-l{display:grid;grid-template-columns:200px minmax(0,1fr);gap:36px;align-items:center}
+.exit-txt{display:flex;flex-direction:column;gap:16px}
+@media (max-width:620px){.exit-l{grid-template-columns:1fr;gap:22px}.exit-pol{max-width:170px}}
+.exit-pol{max-width:200px;width:100%;transform:rotate(-4deg);margin:0}
 .exit-pol img{aspect-ratio:4/4.4}
 .exit-pol figcaption{font-size:20px}
 .exit h2{font-size:clamp(34px,4.6vw,54px);line-height:1.05;color:#fff}
@@ -819,9 +823,11 @@ footer{padding:28px 0 60px;font-size:13px;color:var(--muted)}
 .score>div{padding:16px 14px;border-radius:14px;background:var(--ink,#14201E);color:#fff;display:flex;flex-direction:column;gap:4px}
 .score b{font:600 clamp(26px,3vw,36px)/1 var(--serif);color:#F2B84B}
 .score span{font:500 12px var(--mono);letter-spacing:.04em;color:#BFD3CE}
-.bignums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
-.bignums .bignum{flex-direction:column;gap:6px;align-items:flex-start}
-.bignums .tall{grid-column:2;grid-row:1 / span 2;justify-content:center}
+.bignums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:stretch}
+.bignums .bignum{flex-direction:column;gap:8px;align-items:flex-start;justify-content:flex-start;padding:16px}
+.bignums .bignum span{font-size:13.5px;line-height:1.35}
+.bn-src{display:block;margin-top:8px;font:500 11px var(--mono);color:var(--ink2)}
+@media (max-width:420px){.bignums .bignum b{font-size:36px}.bignums .bignum{padding:14px 12px}}
 .bignums small{font:500 11px var(--mono);color:var(--ink2)}
 .stall{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:28px;align-items:center;margin-top:24px}
 @media (max-width:900px){.stall{grid-template-columns:1fr}}
@@ -947,7 +953,7 @@ a.chip:after{content:" ↘";opacity:.5;font-size:.85em}
     </div>
     <div class="why">
       <div class="why-text reveal">
-        <p>I got hooked on HR in Class 11. Business Studies had chapters on staffing and motivation, and I realised there's a whole function built around how people settle in, connect, grow and stay.</p>
+        <p>It started with one Business Studies chapter in Class 11. Staffing, motivation, people. I remember thinking: wait, there's a whole job built around how people settle in, connect, grow and stay?</p>
         <p>I'd been noticing this for years. My family moved cities a lot, so I changed schools more than once. I learned to spot who made newcomers feel welcome, and why some places were easy to fit into.</p>
         <p>But I wanted to understand the business first. So: BCom (Hons) in Banking, then 1.5 years in operations at Bank of New York Pershing. Now, a PGP in HR.</p>
         <blockquote class="pull">HR isn't a switch for me. I'm finally studying what I've been watching since I was a kid.</blockquote>
@@ -1182,7 +1188,7 @@ a.chip:after{content:" ↘";opacity:.5;font-size:.85em}
           <dt>Why</dt><dd>I wanted to see if a website could make people feel something, not just finish a task. Good workplaces do that too.</dd>
           <dt>Next</dt><dd>Affiliate links and UPI tips are live. A ₹149 yearly pass is planned, with 4 more routes.</dd>
         </dl>
-        <div class="bignums"><div class="bignum"><b data-count="9">9</b><span>train journeys live</span></div><div class="bignum tall"><b data-count="81">81</b><span>visitors in month one<br><small>Microsoft Clarity, 17 Oct – 15 Nov 2026</small></span></div><div class="bignum"><b>₹0</b><span>spent on marketing</span></div></div>
+        <div><div class="bignums"><div class="bignum"><b data-count="9">9</b><span>train journeys live</span></div><div class="bignum"><b data-count="81">81</b><span>visitors in month one</span></div><div class="bignum"><b>₹0</b><span>spent on marketing</span></div></div><small class="bn-src">Visitors: Microsoft Clarity, 17 Oct – 15 Nov 2026</small></div>
         <a class="btn ghost" href="https://windowsafar.com" target="_blank" rel="noopener" style="align-self:flex-start">Ride windowsafar.com ↗</a>
       </div>
       <div class="reveal" data-gallery>
@@ -1484,11 +1490,13 @@ a.chip:after{content:" ↘";opacity:.5;font-size:.85em}
 
 <section class="exit" id="exit">
   <div class="wrap">
-    <div style="display:flex;flex-direction:column;gap:18px">
+    <div class="exit-l">
       <figure class="polaroid exit-pol"><img src="images/prachi-window-crop.jpg" alt="Prachi standing by a window, smiling" width="510" height="640" loading="lazy"><figcaption>Hope we meet soon!</figcaption></figure>
+      <div class="exit-txt">
       <p class="eyebrow">Thanks for reading this far</p>
       <h2>That's my story so far. Let's talk over a 1:1?</h2>
       <p>I want to start where HR meets the business: the processes people use every day, and how they feel using them. 15 minutes is enough.</p>
+      </div>
     </div>
     <div class="contact-list">
       <a href="mailto:prachi.purohit2027@mastersunion.org?subject=15-minute%201%3A1%20from%20your%20portfolio"><span><small>EMAIL · BOOK 15 MINUTES</small>prachi.purohit2027@mastersunion.org</span><button type="button" class="copybtn" id="copyEmail">Copy</button></a>
